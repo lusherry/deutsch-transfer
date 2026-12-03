@@ -1049,10 +1049,10 @@
       ]
     },
     {
-      "id": "vn-group-1",
+      "id": "word-1",
       "topicId": "verb-noun-collocations",
-      "title": "01 · 依赖、行动与申请",
-      "subtitle": "abhängen von · sich ärgern über · anfangen / beginnen mit · arbeiten an / bei · antworten auf · berichten über · sich bewerben um / auf · jdn. um",
+      "title": "abhängen",
+      "subtitle": "abhängen von + Dat.",
       "questions": [
         {
           "id": "vn-1-r1",
@@ -1085,6 +1085,26 @@
           "de": "Die Abhängigkeit vom Smartphone kann zum Problem werden."
         },
         {
+          "id": "vn-1-extra-1",
+          "stage": "transfer",
+          "zh": "能否通过考试取决于准备情况。",
+          "de": "Ob man die Prüfung besteht, hängt von der Vorbereitung ab."
+        },
+        {
+          "id": "vn-1-extra-2",
+          "stage": "transfer",
+          "zh": "学习成效也取决于学习环境。",
+          "de": "Der Lernerfolg hängt auch von der Lernumgebung ab."
+        }
+      ]
+    },
+    {
+      "id": "word-2",
+      "topicId": "verb-noun-collocations",
+      "title": "sich ärgern",
+      "subtitle": "sich ärgern über + Akk.",
+      "questions": [
+        {
           "id": "vn-2-r1",
           "stage": "recall",
           "zh": "为……生气（动词结构＋介词＋格）",
@@ -1103,6 +1123,12 @@
           "de": "Ich ärgere mich über meinen Nachbarn, weil er sehr laut ist."
         },
         {
+          "id": "vn-2-extra-1",
+          "stage": "rebuild",
+          "zh": "我因为邻居太吵而生气。",
+          "de": "Ich ärgere mich über meinen Nachbarn, weil er sehr laut ist."
+        },
+        {
           "id": "vn-2-t1",
           "stage": "transfer",
           "zh": "她为自己的错误感到恼火。",
@@ -1115,16 +1141,30 @@
           "de": "Sein Ärger über die Wartezeit ist groß."
         },
         {
+          "id": "vn-2-extra-2",
+          "stage": "transfer",
+          "zh": "我为公交车迟到而生气。",
+          "de": "Ich ärgere mich über die Verspätung des Busses."
+        }
+      ]
+    },
+    {
+      "id": "word-3",
+      "topicId": "verb-noun-collocations",
+      "title": "anfangen",
+      "subtitle": "anfangen mit + Dat.",
+      "questions": [
+        {
           "id": "vn-3-r1",
           "stage": "recall",
           "zh": "开始做……（动词结构＋介词＋格）",
-          "de": "anfangen / beginnen mit + Dat."
+          "de": "anfangen mit + Dat."
         },
         {
           "id": "vn-3-r2",
           "stage": "recall",
-          "zh": "课程的开始（名词结构）",
-          "de": "der Beginn des Kurses"
+          "zh": "课程的开端",
+          "de": "der Anfang des Kurses"
         },
         {
           "id": "vn-3-b",
@@ -1136,14 +1176,78 @@
           "id": "vn-3-t1",
           "stage": "transfer",
           "zh": "我们从一个简单的练习开始。",
-          "de": "Wir beginnen mit einer einfachen Übung."
+          "de": "Wir fangen mit einer einfachen Übung an."
         },
         {
           "id": "vn-3-t2",
           "stage": "transfer",
           "zh": "课程开始前我复习词汇。",
-          "de": "Vor Beginn des Kurses wiederhole ich Vokabeln."
+          "de": "Vor dem Anfang des Kurses wiederhole ich Vokabeln."
         },
+        {
+          "id": "vn-3-extra-1",
+          "stage": "transfer",
+          "zh": "我明天开始准备考试。",
+          "de": "Ich fange morgen mit der Prüfungsvorbereitung an."
+        },
+        {
+          "id": "vn-3-extra-2",
+          "stage": "transfer",
+          "zh": "我们应该尽早开始学习。",
+          "de": "Wir sollten möglichst früh mit dem Lernen anfangen."
+        }
+      ]
+    },
+    {
+      "id": "word-beginnen",
+      "topicId": "verb-noun-collocations",
+      "title": "beginnen",
+      "subtitle": "beginnen mit + Dat.",
+      "questions": [
+        {
+          "id": "word-beginnen-q1",
+          "stage": "recall",
+          "zh": "开始某事（动介搭配）",
+          "de": "beginnen mit + Dat."
+        },
+        {
+          "id": "word-beginnen-q2",
+          "stage": "recall",
+          "zh": "课程的开始",
+          "de": "der Beginn des Kurses"
+        },
+        {
+          "id": "word-beginnen-q3",
+          "stage": "rebuild",
+          "zh": "课程九点以一个练习开始。",
+          "de": "Der Unterricht beginnt um neun Uhr mit einer Übung."
+        },
+        {
+          "id": "word-beginnen-q4",
+          "stage": "transfer",
+          "zh": "我们从一个简单的问题开始。",
+          "de": "Wir beginnen mit einer einfachen Frage."
+        },
+        {
+          "id": "word-beginnen-q5",
+          "stage": "transfer",
+          "zh": "我想从介绍这个主题开始。",
+          "de": "Ich möchte mit einer kurzen Einführung in das Thema beginnen."
+        },
+        {
+          "id": "word-beginnen-q6",
+          "stage": "transfer",
+          "zh": "课程开始前我会复习词汇。",
+          "de": "Vor Beginn des Kurses wiederhole ich Vokabeln."
+        }
+      ]
+    },
+    {
+      "id": "word-4",
+      "topicId": "verb-noun-collocations",
+      "title": "arbeiten",
+      "subtitle": "arbeiten an / bei + Dat.",
+      "questions": [
         {
           "id": "vn-4-r1",
           "stage": "recall",
@@ -1163,6 +1267,12 @@
           "de": "Ich arbeite gerade an einem neuen Projekt."
         },
         {
+          "id": "vn-4-extra-1",
+          "stage": "rebuild",
+          "zh": "我父亲在一家大公司工作。",
+          "de": "Mein Vater arbeitet bei einer großen Firma."
+        },
+        {
           "id": "vn-4-t1",
           "stage": "transfer",
           "zh": "她在一家博物馆工作，正在研究一个新项目。",
@@ -1174,6 +1284,26 @@
           "zh": "这个项目的工作需要很多时间。",
           "de": "Die Arbeit an diesem Projekt braucht viel Zeit."
         },
+        {
+          "id": "vn-4-extra-2",
+          "stage": "transfer",
+          "zh": "我在写硕士论文。",
+          "de": "Ich arbeite an meiner Masterarbeit."
+        },
+        {
+          "id": "vn-4-extra-3",
+          "stage": "transfer",
+          "zh": "她在一所大学工作。",
+          "de": "Sie arbeitet bei einer Universität."
+        }
+      ]
+    },
+    {
+      "id": "word-5",
+      "topicId": "verb-noun-collocations",
+      "title": "antworten",
+      "subtitle": "antworten auf + Akk.",
+      "questions": [
         {
           "id": "vn-5-r1",
           "stage": "recall",
@@ -1205,6 +1335,26 @@
           "de": "Ich habe noch keine Antwort auf diese Frage gefunden."
         },
         {
+          "id": "vn-5-extra-1",
+          "stage": "transfer",
+          "zh": "你能回复我的问题吗？",
+          "de": "Kannst du auf meine Frage antworten?"
+        },
+        {
+          "id": "vn-5-extra-2",
+          "stage": "transfer",
+          "zh": "许多问题仍然没有答案。",
+          "de": "Auf viele Fragen gibt es noch keine Antwort."
+        }
+      ]
+    },
+    {
+      "id": "word-6",
+      "topicId": "verb-noun-collocations",
+      "title": "berichten",
+      "subtitle": "berichten über + Akk. / von + Dat.",
+      "questions": [
+        {
           "id": "vn-6-r1",
           "stage": "recall",
           "zh": "报道；讲述（动词结构＋介词＋格）",
@@ -1223,6 +1373,12 @@
           "de": "Die Zeitung berichtet über den Unfall."
         },
         {
+          "id": "vn-6-extra-1",
+          "stage": "rebuild",
+          "zh": "我的朋友讲述了他去柏林的旅行。",
+          "de": "Mein Freund berichtet von seiner Reise nach Berlin."
+        },
+        {
           "id": "vn-6-t1",
           "stage": "transfer",
           "zh": "她向我们讲述了在德国的经历。",
@@ -1234,6 +1390,26 @@
           "zh": "我读了一份关于住房问题的报告。",
           "de": "Ich habe einen Bericht über das Wohnungsproblem gelesen."
         },
+        {
+          "id": "vn-6-extra-2",
+          "stage": "transfer",
+          "zh": "媒体报道了教育领域的新发展。",
+          "de": "Die Medien berichten über neue Entwicklungen im Bildungsbereich."
+        },
+        {
+          "id": "vn-6-extra-3",
+          "stage": "transfer",
+          "zh": "她讲述了自己在国外的经历。",
+          "de": "Sie berichtet von ihren Erfahrungen im Ausland."
+        }
+      ]
+    },
+    {
+      "id": "word-7",
+      "topicId": "verb-noun-collocations",
+      "title": "sich bewerben",
+      "subtitle": "sich bewerben um / auf + Akk.; bei + Dat.",
+      "questions": [
         {
           "id": "vn-7-r1",
           "stage": "recall",
@@ -1253,6 +1429,18 @@
           "de": "Ich bewerbe mich um einen Studienplatz."
         },
         {
+          "id": "vn-7-extra-1",
+          "stage": "rebuild",
+          "zh": "我的哥哥向一家德国公司申请。",
+          "de": "Mein großer Bruder bewirbt sich bei einer deutschen Firma."
+        },
+        {
+          "id": "vn-7-extra-2",
+          "stage": "rebuild",
+          "zh": "他申请一个教师职位。",
+          "de": "Er bewirbt sich auf eine Stelle als Lehrer."
+        },
+        {
           "id": "vn-7-t1",
           "stage": "transfer",
           "zh": "她向一家德国公司申请一个职位。",
@@ -1264,6 +1452,26 @@
           "zh": "我正在准备大学入学申请。",
           "de": "Ich bereite meine Bewerbung um einen Studienplatz vor."
         },
+        {
+          "id": "vn-7-extra-3",
+          "stage": "transfer",
+          "zh": "我想向这所大学申请奖学金。",
+          "de": "Ich möchte mich bei dieser Universität um ein Stipendium bewerben."
+        },
+        {
+          "id": "vn-7-extra-4",
+          "stage": "transfer",
+          "zh": "许多毕业生申请同一个职位。",
+          "de": "Viele Absolventen bewerben sich auf dieselbe Stelle."
+        }
+      ]
+    },
+    {
+      "id": "word-8",
+      "topicId": "verb-noun-collocations",
+      "title": "bitten",
+      "subtitle": "jdn. um + Akk. bitten",
+      "questions": [
         {
           "id": "vn-8-r1",
           "stage": "recall",
@@ -1293,14 +1501,26 @@
           "stage": "transfer",
           "zh": "她回应了我的求助请求。",
           "de": "Sie hat auf meine Bitte um Hilfe reagiert."
+        },
+        {
+          "id": "vn-8-extra-1",
+          "stage": "transfer",
+          "zh": "我可以请你帮忙吗？",
+          "de": "Kann ich dich um Hilfe bitten?"
+        },
+        {
+          "id": "vn-8-extra-2",
+          "stage": "transfer",
+          "zh": "学生可以向老师寻求支持。",
+          "de": "Studierende können ihre Lehrenden um Unterstützung bitten."
         }
       ]
     },
     {
-      "id": "vn-group-2",
+      "id": "word-9",
       "topicId": "verb-noun-collocations",
-      "title": "02 · 交流、人际与决定",
-      "subtitle": "jdm. für · diskutieren über · sich unterhalten mit · jdn. zu · (sich) erinnern an · sich entscheiden für / gegen · sich entschuldigen bei",
+      "title": "danken",
+      "subtitle": "jdm. für + Akk. danken",
       "questions": [
         {
           "id": "vn-9-r1",
@@ -1321,6 +1541,12 @@
           "de": "Ich danke dir für deine Hilfe."
         },
         {
+          "id": "vn-9-extra-1",
+          "stage": "rebuild",
+          "zh": "我感谢我的父母。",
+          "de": "Mein Dank geht an meine Eltern."
+        },
+        {
           "id": "vn-9-t1",
           "stage": "transfer",
           "zh": "我感谢老师的支持。",
@@ -1332,6 +1558,20 @@
           "zh": "我对父母的感谢特别深切。",
           "de": "Mein Dank an meine Eltern ist besonders groß."
         },
+        {
+          "id": "vn-9-extra-2",
+          "stage": "transfer",
+          "zh": "谢谢您的耐心。",
+          "de": "Ich danke Ihnen für Ihre Geduld."
+        }
+      ]
+    },
+    {
+      "id": "word-10",
+      "topicId": "verb-noun-collocations",
+      "title": "diskutieren",
+      "subtitle": "diskutieren über + Akk.",
+      "questions": [
         {
           "id": "vn-10-r1",
           "stage": "recall",
@@ -1363,6 +1603,70 @@
           "de": "Die Diskussion über dieses Thema ist sehr wichtig."
         },
         {
+          "id": "vn-10-extra-1",
+          "stage": "transfer",
+          "zh": "我们应该讨论这个问题的可能解决方案。",
+          "de": "Wir sollten über mögliche Lösungen für dieses Problem diskutieren."
+        },
+        {
+          "id": "vn-10-extra-2",
+          "stage": "transfer",
+          "zh": "关于教育公平的讨论十分重要。",
+          "de": "Die Diskussion über Bildungsgerechtigkeit ist sehr wichtig."
+        }
+      ]
+    },
+    {
+      "id": "word-besprechen",
+      "topicId": "verb-noun-collocations",
+      "title": "besprechen",
+      "subtitle": "etw. (Akk.) mit jdm. (Dat.) besprechen",
+      "questions": [
+        {
+          "id": "word-besprechen-q1",
+          "stage": "recall",
+          "zh": "与某人商谈某事（动词结构）",
+          "de": "etwas (Akk.) mit jemandem (Dat.) besprechen"
+        },
+        {
+          "id": "word-besprechen-q2",
+          "stage": "recall",
+          "zh": "会议、商谈（名词）",
+          "de": "die Besprechung, -en"
+        },
+        {
+          "id": "word-besprechen-q3",
+          "stage": "transfer",
+          "zh": "我想和老师讨论我的问题。",
+          "de": "Ich möchte mein Problem mit dem Lehrer besprechen."
+        },
+        {
+          "id": "word-besprechen-q4",
+          "stage": "transfer",
+          "zh": "我们应该一起讨论这个计划。",
+          "de": "Wir sollten diesen Plan gemeinsam besprechen."
+        },
+        {
+          "id": "word-besprechen-q5",
+          "stage": "transfer",
+          "zh": "在作出决定之前，我们应该讨论所有可能性。",
+          "de": "Bevor wir eine Entscheidung treffen, sollten wir alle Möglichkeiten besprechen."
+        },
+        {
+          "id": "word-besprechen-q6",
+          "stage": "transfer",
+          "zh": "明天我们有一场关于这个项目的会议。",
+          "de": "Morgen haben wir eine Besprechung zu diesem Projekt."
+        }
+      ]
+    },
+    {
+      "id": "word-11",
+      "topicId": "verb-noun-collocations",
+      "title": "sich unterhalten",
+      "subtitle": "sich unterhalten mit + Dat. / über + Akk.",
+      "questions": [
+        {
           "id": "vn-11-r1",
           "stage": "recall",
           "zh": "与……交谈；谈论……（动词结构＋介词＋格）",
@@ -1381,6 +1685,12 @@
           "de": "Ich unterhalte mich mit meinem Lehrer."
         },
         {
+          "id": "vn-11-extra-1",
+          "stage": "rebuild",
+          "zh": "我们谈论我们的旅行。",
+          "de": "Wir unterhalten uns über unsere Reise."
+        },
+        {
           "id": "vn-11-t1",
           "stage": "transfer",
           "zh": "我们和朋友聊了旅行计划。",
@@ -1392,6 +1702,20 @@
           "zh": "我很喜欢与她的谈话。",
           "de": "Die Unterhaltung mit ihr hat mir gut gefallen."
         },
+        {
+          "id": "vn-11-extra-2",
+          "stage": "transfer",
+          "zh": "我喜欢与朋友谈论不同的文化。",
+          "de": "Ich unterhalte mich gern mit Freunden über verschiedene Kulturen."
+        }
+      ]
+    },
+    {
+      "id": "word-12",
+      "topicId": "verb-noun-collocations",
+      "title": "einladen",
+      "subtitle": "jdn. zu + Dat. einladen",
+      "questions": [
         {
           "id": "vn-12-r1",
           "stage": "recall",
@@ -1411,6 +1735,12 @@
           "de": "Ich lade meine Freunde zu meinem Geburtstag ein."
         },
         {
+          "id": "vn-12-extra-1",
+          "stage": "rebuild",
+          "zh": "我邀请朋友参加我的生日聚会。",
+          "de": "Ich lade meine Freunde zu meinem Geburtstag ein."
+        },
+        {
           "id": "vn-12-t1",
           "stage": "transfer",
           "zh": "她邀请我参加一个展览开幕式。",
@@ -1422,6 +1752,20 @@
           "zh": "我收到了参加展览开幕式的邀请。",
           "de": "Ich habe eine Einladung zu einer Ausstellungseröffnung bekommen."
         },
+        {
+          "id": "vn-12-extra-2",
+          "stage": "transfer",
+          "zh": "我想邀请你一起吃晚饭。",
+          "de": "Ich möchte dich zum Abendessen einladen."
+        }
+      ]
+    },
+    {
+      "id": "word-13",
+      "topicId": "verb-noun-collocations",
+      "title": "(sich) erinnern",
+      "subtitle": "(sich) erinnern an + Akk.",
+      "questions": [
         {
           "id": "vn-13-r1",
           "stage": "recall",
@@ -1441,6 +1785,12 @@
           "de": "Ich erinnere mich an meinen ersten Schultag."
         },
         {
+          "id": "vn-13-extra-1",
+          "stage": "rebuild",
+          "zh": "你能提醒我这个约会吗？",
+          "de": "Kannst du mich an den Termin erinnern?"
+        },
+        {
           "id": "vn-13-t1",
           "stage": "transfer",
           "zh": "这张照片让我想起童年。",
@@ -1452,6 +1802,26 @@
           "zh": "我保留着对这次旅行的美好回忆。",
           "de": "Ich habe schöne Erinnerungen an diese Reise."
         },
+        {
+          "id": "vn-13-extra-2",
+          "stage": "transfer",
+          "zh": "我还清楚地记得我的第一堂德语课。",
+          "de": "Ich erinnere mich noch gut an meine erste Deutschstunde."
+        },
+        {
+          "id": "vn-13-extra-3",
+          "stage": "transfer",
+          "zh": "食物经常让人们想起童年。",
+          "de": "Essen erinnert Menschen oft an ihre Kindheit."
+        }
+      ]
+    },
+    {
+      "id": "word-14",
+      "topicId": "verb-noun-collocations",
+      "title": "sich entscheiden",
+      "subtitle": "sich entscheiden für / gegen + Akk.",
+      "questions": [
         {
           "id": "vn-14-r1",
           "stage": "recall",
@@ -1471,6 +1841,12 @@
           "de": "Ich entscheide mich für ein Studium in Deutschland."
         },
         {
+          "id": "vn-14-extra-1",
+          "stage": "rebuild",
+          "zh": "他决定不接受这份工作。",
+          "de": "Er entscheidet sich gegen das Jobangebot."
+        },
+        {
           "id": "vn-14-t1",
           "stage": "transfer",
           "zh": "她决定不接受这份工作。",
@@ -1482,6 +1858,26 @@
           "zh": "选择在国外学习的决定并不容易。",
           "de": "Die Entscheidung für ein Studium im Ausland ist nicht einfach."
         },
+        {
+          "id": "vn-14-extra-2",
+          "stage": "transfer",
+          "zh": "许多年轻人选择在国外学习。",
+          "de": "Viele junge Menschen entscheiden sich für ein Studium im Ausland."
+        },
+        {
+          "id": "vn-14-extra-3",
+          "stage": "transfer",
+          "zh": "选择专业是一项重要的决定。",
+          "de": "Die Entscheidung für einen Studiengang ist eine wichtige Entscheidung."
+        }
+      ]
+    },
+    {
+      "id": "word-15",
+      "topicId": "verb-noun-collocations",
+      "title": "sich entschuldigen",
+      "subtitle": "sich entschuldigen bei + Dat. / für + Akk.",
+      "questions": [
         {
           "id": "vn-15-r1",
           "stage": "recall",
@@ -1501,6 +1897,12 @@
           "de": "Ich entschuldige mich für meinen Fehler."
         },
         {
+          "id": "vn-15-extra-1",
+          "stage": "rebuild",
+          "zh": "我向我的女老师道歉。",
+          "de": "Ich entschuldige mich bei meiner Lehrerin."
+        },
+        {
           "id": "vn-15-t1",
           "stage": "transfer",
           "zh": "我为迟到向老师道歉。",
@@ -1511,14 +1913,20 @@
           "stage": "transfer",
           "zh": "我接受了他为迟到所作的道歉。",
           "de": "Ich habe seine Entschuldigung für die Verspätung angenommen."
+        },
+        {
+          "id": "vn-15-extra-2",
+          "stage": "transfer",
+          "zh": "我想为迟到向您道歉。",
+          "de": "Ich möchte mich bei Ihnen für meine Verspätung entschuldigen."
         }
       ]
     },
     {
-      "id": "vn-group-3",
+      "id": "word-16",
       "topicId": "verb-noun-collocations",
-      "title": "03 · 恢复、能力与信念",
-      "subtitle": "sich erholen von · fähig sein zu · jdn. nach · sich freuen auf / über · befreundet sein mit · glauben an · hoffen auf",
+      "title": "sich erholen",
+      "subtitle": "sich erholen von + Dat.",
       "questions": [
         {
           "id": "vn-16-r1",
@@ -1551,6 +1959,26 @@
           "de": "Urlaub hilft bei der Erholung vom Alltagsstress."
         },
         {
+          "id": "vn-16-extra-1",
+          "stage": "transfer",
+          "zh": "周末我想从工作压力中恢复过来。",
+          "de": "Am Wochenende möchte ich mich vom Arbeitsstress erholen."
+        },
+        {
+          "id": "vn-16-extra-2",
+          "stage": "transfer",
+          "zh": "规律的休息对于恢复精力很重要。",
+          "de": "Regelmäßige Pausen sind für die Erholung wichtig."
+        }
+      ]
+    },
+    {
+      "id": "word-17",
+      "topicId": "verb-noun-collocations",
+      "title": "die Fähigkeit haben / fähig sein",
+      "subtitle": "fähig sein zu + Dat. / etwas zu tun",
+      "questions": [
+        {
           "id": "vn-17-r1",
           "stage": "recall",
           "zh": "有能力做某事（动词结构＋介词＋格）",
@@ -1569,6 +1997,18 @@
           "de": "Sie ist fähig, selbstständig zu lernen."
         },
         {
+          "id": "vn-17-extra-1",
+          "stage": "rebuild",
+          "zh": "她具有快速学习德语的能力。",
+          "de": "Sie hat die Fähigkeit, schnell Deutsch zu lernen."
+        },
+        {
+          "id": "vn-17-extra-2",
+          "stage": "rebuild",
+          "zh": "她有能力独立学习。",
+          "de": "Sie ist zum selbstständigen Lernen fähig."
+        },
+        {
           "id": "vn-17-t1",
           "stage": "transfer",
           "zh": "学生应该能够独立作出决定。",
@@ -1580,6 +2020,20 @@
           "zh": "独立作出决定的能力很重要。",
           "de": "Die Fähigkeit, selbstständig Entscheidungen zu treffen, ist wichtig."
         },
+        {
+          "id": "vn-17-extra-3",
+          "stage": "transfer",
+          "zh": "大学生应该具备批判性思考的能力。",
+          "de": "Studierende sollten die Fähigkeit haben, kritisch zu denken."
+        }
+      ]
+    },
+    {
+      "id": "word-18",
+      "topicId": "verb-noun-collocations",
+      "title": "fragen",
+      "subtitle": "jdn. nach + Dat. fragen",
+      "questions": [
         {
           "id": "vn-18-r1",
           "stage": "recall",
@@ -1599,6 +2053,18 @@
           "de": "Ich frage den Lehrer nach dem Prüfungstermin."
         },
         {
+          "id": "vn-18-extra-1",
+          "stage": "rebuild",
+          "zh": "我有一个问题想问我的老师。",
+          "de": "Ich habe eine Frage an meinen Lehrer."
+        },
+        {
+          "id": "vn-18-extra-2",
+          "stage": "rebuild",
+          "zh": "我有一个关于德语课程的问题。",
+          "de": "Ich habe eine Frage zum Deutschkurs."
+        },
+        {
           "id": "vn-18-t1",
           "stage": "transfer",
           "zh": "我想向大学询问申请条件。",
@@ -1610,6 +2076,20 @@
           "zh": "我有一个关于这门课程的问题想问您。",
           "de": "Ich habe eine Frage zu diesem Kurs an Sie."
         },
+        {
+          "id": "vn-18-extra-3",
+          "stage": "transfer",
+          "zh": "我可以向您询问考试结果吗？",
+          "de": "Darf ich Sie nach dem Prüfungsergebnis fragen?"
+        }
+      ]
+    },
+    {
+      "id": "word-19",
+      "topicId": "verb-noun-collocations",
+      "title": "sich freuen",
+      "subtitle": "sich freuen auf / über + Akk.",
+      "questions": [
         {
           "id": "vn-19-r1",
           "stage": "recall",
@@ -1629,6 +2109,12 @@
           "de": "Ich freue mich auf die Sommerferien."
         },
         {
+          "id": "vn-19-extra-1",
+          "stage": "rebuild",
+          "zh": "我为你的礼物感到高兴。",
+          "de": "Ich freue mich über dein Geschenk."
+        },
+        {
           "id": "vn-19-t1",
           "stage": "transfer",
           "zh": "她为好成绩感到高兴，也期待假期。",
@@ -1640,6 +2126,26 @@
           "zh": "她对即将到来的旅行充满期待。",
           "de": "Ihre Freude auf die bevorstehende Reise ist groß."
         },
+        {
+          "id": "vn-19-extra-2",
+          "stage": "transfer",
+          "zh": "我期待与你合作。",
+          "de": "Ich freue mich darauf, mit dir zusammenzuarbeiten."
+        },
+        {
+          "id": "vn-19-extra-3",
+          "stage": "transfer",
+          "zh": "她为自己的进步感到高兴。",
+          "de": "Sie freut sich über ihre Fortschritte."
+        }
+      ]
+    },
+    {
+      "id": "word-20",
+      "topicId": "verb-noun-collocations",
+      "title": "befreundet sein",
+      "subtitle": "befreundet sein mit + Dat.",
+      "questions": [
         {
           "id": "vn-20-r1",
           "stage": "recall",
@@ -1671,6 +2177,26 @@
           "de": "Die Freundschaft mit ihr ist mir wichtig."
         },
         {
+          "id": "vn-20-extra-1",
+          "stage": "transfer",
+          "zh": "我们已经是五年的朋友了。",
+          "de": "Wir sind seit fünf Jahren miteinander befreundet."
+        },
+        {
+          "id": "vn-20-extra-2",
+          "stage": "transfer",
+          "zh": "共同的兴趣可以促进友谊。",
+          "de": "Gemeinsame Interessen können Freundschaften fördern."
+        }
+      ]
+    },
+    {
+      "id": "word-21",
+      "topicId": "verb-noun-collocations",
+      "title": "glauben",
+      "subtitle": "glauben an + Akk. / jdm. glauben",
+      "questions": [
+        {
           "id": "vn-21-r1",
           "stage": "recall",
           "zh": "相信能力或信念；相信某人的话（动词结构＋介词＋格）",
@@ -1689,6 +2215,18 @@
           "de": "Ich glaube an dich."
         },
         {
+          "id": "vn-21-extra-1",
+          "stage": "rebuild",
+          "zh": "我相信你说的话。",
+          "de": "Ich glaube dir."
+        },
+        {
+          "id": "vn-21-extra-2",
+          "stage": "rebuild",
+          "zh": "对自己的信念",
+          "de": "der Glaube an sich selbst"
+        },
+        {
           "id": "vn-21-t1",
           "stage": "transfer",
           "zh": "我相信自己的能力，但不相信他说的话。",
@@ -1700,6 +2238,20 @@
           "zh": "对自己的信心可以帮助我们克服困难。",
           "de": "Der Glaube an sich selbst kann uns helfen, Schwierigkeiten zu überwinden."
         },
+        {
+          "id": "vn-21-extra-3",
+          "stage": "transfer",
+          "zh": "我认为教育可以改变一个人的生活。",
+          "de": "Ich glaube, dass Bildung das Leben eines Menschen verändern kann."
+        }
+      ]
+    },
+    {
+      "id": "word-22",
+      "topicId": "verb-noun-collocations",
+      "title": "hoffen",
+      "subtitle": "hoffen auf + Akk. / dass / zu",
+      "questions": [
         {
           "id": "vn-22-r1",
           "stage": "recall",
@@ -1719,6 +2271,18 @@
           "de": "Ich hoffe auf eine gute Note."
         },
         {
+          "id": "vn-22-extra-1",
+          "stage": "rebuild",
+          "zh": "我希望自己能通过考试。（dass 从句）",
+          "de": "Ich hoffe, dass ich die Prüfung bestehe."
+        },
+        {
+          "id": "vn-22-extra-2",
+          "stage": "rebuild",
+          "zh": "我希望通过考试。（zu 不定式）",
+          "de": "Ich hoffe, die Prüfung zu bestehen."
+        },
+        {
           "id": "vn-22-t1",
           "stage": "transfer",
           "zh": "我希望获得一个大学入学名额。",
@@ -1729,14 +2293,20 @@
           "stage": "transfer",
           "zh": "许多学生仍然抱有获得奖学金的希望。",
           "de": "Viele Studierende haben noch Hoffnung auf ein Stipendium."
+        },
+        {
+          "id": "vn-22-extra-3",
+          "stage": "transfer",
+          "zh": "我希望你能通过考试。",
+          "de": "Ich hoffe, dass du die Prüfung bestehst."
         }
       ]
     },
     {
-      "id": "vn-group-4",
+      "id": "word-23",
       "topicId": "verb-noun-collocations",
-      "title": "04 · 信息、压力与参与",
-      "subtitle": "(sich) informieren über · sich konzentrieren auf · leiden an / unter · reagieren auf · jdn. vor · sich sorgen um / sorgen für · sich streiten mit · suchen nach",
+      "title": "(sich) informieren",
+      "subtitle": "(sich) informieren über + Akk.",
       "questions": [
         {
           "id": "vn-23-r1",
@@ -1757,6 +2327,12 @@
           "de": "Ich informiere mich über das Studium in Deutschland."
         },
         {
+          "id": "vn-23-extra-1",
+          "stage": "rebuild",
+          "zh": "老师向我们告知考试信息。",
+          "de": "Der Lehrer informiert uns über die Prüfung."
+        },
+        {
           "id": "vn-23-t1",
           "stage": "transfer",
           "zh": "老师向我们介绍考试流程。",
@@ -1768,6 +2344,20 @@
           "zh": "我需要更多关于申请条件的信息。",
           "de": "Ich brauche mehr Informationen über die Bewerbungsvoraussetzungen."
         },
+        {
+          "id": "vn-23-extra-2",
+          "stage": "transfer",
+          "zh": "申请前应该向大学了解申请条件。",
+          "de": "Vor der Bewerbung sollte man sich bei der Universität über die Bewerbungsvoraussetzungen informieren."
+        }
+      ]
+    },
+    {
+      "id": "word-24",
+      "topicId": "verb-noun-collocations",
+      "title": "sich konzentrieren",
+      "subtitle": "sich konzentrieren auf + Akk.",
+      "questions": [
         {
           "id": "vn-24-r1",
           "stage": "recall",
@@ -1799,6 +2389,26 @@
           "de": "Lärm erschwert die Konzentration auf das Lernen."
         },
         {
+          "id": "vn-24-extra-1",
+          "stage": "transfer",
+          "zh": "我很难集中注意力。",
+          "de": "Ich habe Schwierigkeiten, mich zu konzentrieren."
+        },
+        {
+          "id": "vn-24-extra-2",
+          "stage": "transfer",
+          "zh": "学生应该专注于自己的学习。",
+          "de": "Studierende sollten sich auf ihr Studium konzentrieren."
+        }
+      ]
+    },
+    {
+      "id": "word-25",
+      "topicId": "verb-noun-collocations",
+      "title": "leiden",
+      "subtitle": "leiden an / unter + Dat.",
+      "questions": [
+        {
           "id": "vn-25-r1",
           "stage": "recall",
           "zh": "患有疾病；受到困扰（动词结构＋介词＋格）",
@@ -1817,6 +2427,12 @@
           "de": "Mein Freund leidet an Diabetes."
         },
         {
+          "id": "vn-25-extra-1",
+          "stage": "rebuild",
+          "zh": "许多大学生受到考试压力的困扰。",
+          "de": "Viele Studierende leiden unter Prüfungsstress."
+        },
+        {
           "id": "vn-25-t1",
           "stage": "transfer",
           "zh": "许多人受到工作压力的困扰。",
@@ -1828,6 +2444,26 @@
           "zh": "这种疾病给许多人带来痛苦。",
           "de": "Diese Krankheit verursacht bei vielen Menschen Leid."
         },
+        {
+          "id": "vn-25-extra-2",
+          "stage": "transfer",
+          "zh": "一些人患有慢性疾病。",
+          "de": "Einige Menschen leiden an chronischen Krankheiten."
+        },
+        {
+          "id": "vn-25-extra-3",
+          "stage": "transfer",
+          "zh": "许多孩子受到家庭冲突的困扰。",
+          "de": "Viele Kinder leiden unter Konflikten in der Familie."
+        }
+      ]
+    },
+    {
+      "id": "word-26",
+      "topicId": "verb-noun-collocations",
+      "title": "reagieren",
+      "subtitle": "reagieren auf + Akk.",
+      "questions": [
         {
           "id": "vn-26-r1",
           "stage": "recall",
@@ -1859,6 +2495,26 @@
           "de": "Ihre Reaktion auf diese Nachricht hat mich überrascht."
         },
         {
+          "id": "vn-26-extra-1",
+          "stage": "transfer",
+          "zh": "政府应当迅速应对社会变化。",
+          "de": "Die Regierung sollte schnell auf gesellschaftliche Veränderungen reagieren."
+        },
+        {
+          "id": "vn-26-extra-2",
+          "stage": "transfer",
+          "zh": "她对批评的反应很冷静。",
+          "de": "Ihre Reaktion auf die Kritik war ruhig."
+        }
+      ]
+    },
+    {
+      "id": "word-27",
+      "topicId": "verb-noun-collocations",
+      "title": "schützen",
+      "subtitle": "jdn. vor + Dat. schützen",
+      "questions": [
+        {
           "id": "vn-27-r1",
           "stage": "recall",
           "zh": "保护……免受……（动词结构＋介词＋格）",
@@ -1889,6 +2545,26 @@
           "de": "Der Schutz persönlicher Daten vor Missbrauch ist wichtig."
         },
         {
+          "id": "vn-27-extra-1",
+          "stage": "transfer",
+          "zh": "我们必须保护环境免受污染。",
+          "de": "Wir müssen die Umwelt vor Verschmutzung schützen."
+        },
+        {
+          "id": "vn-27-extra-2",
+          "stage": "transfer",
+          "zh": "保护隐私具有重要意义。",
+          "de": "Der Schutz der Privatsphäre ist von großer Bedeutung."
+        }
+      ]
+    },
+    {
+      "id": "word-28",
+      "topicId": "verb-noun-collocations",
+      "title": "(sich) sorgen",
+      "subtitle": "sich sorgen um / sorgen für + Akk.",
+      "questions": [
+        {
           "id": "vn-28-r1",
           "stage": "recall",
           "zh": "担心；照顾、保障（动词结构＋介词＋格）",
@@ -1907,6 +2583,18 @@
           "de": "Meine Mutter sorgt sich um meine Gesundheit."
         },
         {
+          "id": "vn-28-extra-1",
+          "stage": "rebuild",
+          "zh": "我父亲照顾并供养家庭。",
+          "de": "Mein Vater sorgt für die Familie."
+        },
+        {
+          "id": "vn-28-extra-2",
+          "stage": "rebuild",
+          "zh": "我担心自己的未来。",
+          "de": "Ich mache mir Sorgen um meine Zukunft."
+        },
+        {
           "id": "vn-28-t1",
           "stage": "transfer",
           "zh": "政府必须保障公民的安全。",
@@ -1918,6 +2606,26 @@
           "zh": "许多学生担心自己的未来。",
           "de": "Viele Studierende machen sich Sorgen um ihre Zukunft."
         },
+        {
+          "id": "vn-28-extra-3",
+          "stage": "transfer",
+          "zh": "许多父母担心孩子的教育。",
+          "de": "Viele Eltern machen sich Sorgen um die Bildung ihrer Kinder."
+        },
+        {
+          "id": "vn-28-extra-4",
+          "stage": "transfer",
+          "zh": "学校应该确保良好的学习条件。",
+          "de": "Schulen sollten für gute Lernbedingungen sorgen."
+        }
+      ]
+    },
+    {
+      "id": "word-29",
+      "topicId": "verb-noun-collocations",
+      "title": "sich streiten",
+      "subtitle": "sich streiten mit + Dat. / um / über + Akk.",
+      "questions": [
         {
           "id": "vn-29-r1",
           "stage": "recall",
@@ -1937,6 +2645,12 @@
           "de": "Ich streite mich oft mit meinem Bruder."
         },
         {
+          "id": "vn-29-extra-1",
+          "stage": "rebuild",
+          "zh": "孩子们争抢一个玩具。",
+          "de": "Die Kinder streiten sich um ein Spielzeug."
+        },
+        {
           "id": "vn-29-t1",
           "stage": "transfer",
           "zh": "室友经常为家务问题争吵。",
@@ -1948,6 +2662,26 @@
           "zh": "关于家务的争吵可能损害关系。",
           "de": "Ein Streit über die Hausarbeit kann die Beziehung belasten."
         },
+        {
+          "id": "vn-29-extra-2",
+          "stage": "transfer",
+          "zh": "他们经常因为钱而争吵。",
+          "de": "Sie streiten sich oft um Geld."
+        },
+        {
+          "id": "vn-29-extra-3",
+          "stage": "transfer",
+          "zh": "我们不应该因为不同的意见而争吵。",
+          "de": "Wir sollten uns nicht wegen unterschiedlicher Meinungen streiten."
+        }
+      ]
+    },
+    {
+      "id": "word-30",
+      "topicId": "verb-noun-collocations",
+      "title": "suchen",
+      "subtitle": "suchen nach + Dat. / suchen + Akk.",
+      "questions": [
         {
           "id": "vn-30-r1",
           "stage": "recall",
@@ -1967,6 +2701,30 @@
           "de": "Ich suche meinen Schlüssel."
         },
         {
+          "id": "vn-30-extra-1",
+          "stage": "rebuild",
+          "zh": "我正在寻找一套住房。",
+          "de": "Ich suche nach einer Wohnung."
+        },
+        {
+          "id": "vn-30-extra-2",
+          "stage": "rebuild",
+          "zh": "寻找住房很困难。",
+          "de": "Die Suche nach einer Wohnung ist schwierig."
+        },
+        {
+          "id": "vn-30-extra-3",
+          "stage": "rebuild",
+          "zh": "许多年轻人正在寻找自己的身份认同。",
+          "de": "Viele junge Menschen sind auf der Suche nach ihrer eigenen Identität."
+        },
+        {
+          "id": "vn-30-extra-4",
+          "stage": "rebuild",
+          "zh": "我们应该共同寻找这个问题的解决方案。",
+          "de": "Wir sollten gemeinsam nach einer Lösung für dieses Problem suchen."
+        },
+        {
           "id": "vn-30-t1",
           "stage": "transfer",
           "zh": "我们必须寻找解决办法。",
@@ -1977,14 +2735,20 @@
           "stage": "transfer",
           "zh": "寻找合适的专业需要时间。",
           "de": "Die Suche nach einem passenden Studiengang braucht Zeit."
+        },
+        {
+          "id": "vn-30-extra-5",
+          "stage": "transfer",
+          "zh": "许多毕业生正在寻找工作。",
+          "de": "Viele Absolventen sind auf der Suche nach einer Arbeitsstelle."
         }
       ]
     },
     {
-      "id": "vn-group-5",
+      "id": "word-31",
       "topicId": "verb-noun-collocations",
-      "title": "05 · 参与、梦想与判断",
-      "subtitle": "teilnehmen an · träumen von · übersetzen aus · vertrauen · verzichten auf · sich vorbereiten auf · wissen über · zweifeln an",
+      "title": "teilnehmen",
+      "subtitle": "teilnehmen an + Dat.",
       "questions": [
         {
           "id": "vn-31-r1",
@@ -2005,6 +2769,12 @@
           "de": "Ich nehme an einem Deutschkurs teil."
         },
         {
+          "id": "vn-31-extra-1",
+          "stage": "rebuild",
+          "zh": "参加这门课程是免费的。",
+          "de": "Die Teilnahme an diesem Kurs ist kostenlos."
+        },
+        {
           "id": "vn-31-t1",
           "stage": "transfer",
           "zh": "许多学生参加了这个项目。",
@@ -2016,6 +2786,20 @@
           "zh": "参加这次会议是免费的。",
           "de": "Die Teilnahme an dieser Konferenz ist kostenlos."
         },
+        {
+          "id": "vn-31-extra-2",
+          "stage": "transfer",
+          "zh": "每个学生都应该有机会参加文化活动。",
+          "de": "Jeder Studierende sollte die Möglichkeit haben, an kulturellen Veranstaltungen teilzunehmen."
+        }
+      ]
+    },
+    {
+      "id": "word-32",
+      "topicId": "verb-noun-collocations",
+      "title": "träumen",
+      "subtitle": "träumen von + Dat. / davon, zu",
+      "questions": [
         {
           "id": "vn-32-r1",
           "stage": "recall",
@@ -2047,6 +2831,26 @@
           "de": "Sie hat ihren Traum von einer Weltreise verwirklicht."
         },
         {
+          "id": "vn-32-extra-1",
+          "stage": "transfer",
+          "zh": "我梦想环游世界。",
+          "de": "Ich träume davon, die Welt zu bereisen."
+        },
+        {
+          "id": "vn-32-extra-2",
+          "stage": "transfer",
+          "zh": "许多年轻人梦想拥有一份有意义的工作。",
+          "de": "Viele junge Menschen träumen von einer sinnvollen Arbeit."
+        }
+      ]
+    },
+    {
+      "id": "word-33",
+      "topicId": "verb-noun-collocations",
+      "title": "übersetzen",
+      "subtitle": "übersetzen aus + Dat. / in + Akk.",
+      "questions": [
+        {
           "id": "vn-33-r1",
           "stage": "recall",
           "zh": "从……翻译成……（动词结构＋介词＋格）",
@@ -2077,6 +2881,26 @@
           "de": "Die Übersetzung dieses Artikels ins Chinesische ist nicht einfach."
         },
         {
+          "id": "vn-33-extra-1",
+          "stage": "transfer",
+          "zh": "你能把这句话翻译成德语吗？",
+          "de": "Kannst du diesen Satz ins Deutsche übersetzen?"
+        },
+        {
+          "id": "vn-33-extra-2",
+          "stage": "transfer",
+          "zh": "从德语翻译学术文章需要专业知识。",
+          "de": "Die Übersetzung wissenschaftlicher Texte aus dem Deutschen erfordert Fachwissen."
+        }
+      ]
+    },
+    {
+      "id": "word-34",
+      "topicId": "verb-noun-collocations",
+      "title": "vertrauen",
+      "subtitle": "vertrauen + Dat. / auf + Akk.",
+      "questions": [
+        {
           "id": "vn-34-r1",
           "stage": "recall",
           "zh": "信任；信赖（动词结构＋介词＋格）",
@@ -2095,6 +2919,18 @@
           "de": "Ich vertraue meinem Lehrer."
         },
         {
+          "id": "vn-34-extra-1",
+          "stage": "rebuild",
+          "zh": "我对自己的能力有信心。（vertrauen auf）",
+          "de": "Ich vertraue auf meine eigenen Fähigkeiten."
+        },
+        {
+          "id": "vn-34-extra-2",
+          "stage": "rebuild",
+          "zh": "我信任我的老师。（名词表达）",
+          "de": "Ich habe Vertrauen in meinen Lehrer."
+        },
+        {
           "id": "vn-34-t1",
           "stage": "transfer",
           "zh": "我相信自己的能力。",
@@ -2106,6 +2942,26 @@
           "zh": "许多人不再信任这个机构。",
           "de": "Viele Menschen haben kein Vertrauen mehr in diese Institution."
         },
+        {
+          "id": "vn-34-extra-3",
+          "stage": "transfer",
+          "zh": "学生应该相信自己的能力。",
+          "de": "Studierende sollten auf ihre eigenen Fähigkeiten vertrauen."
+        },
+        {
+          "id": "vn-34-extra-4",
+          "stage": "transfer",
+          "zh": "信任对人际关系非常重要。",
+          "de": "Vertrauen ist für zwischenmenschliche Beziehungen sehr wichtig."
+        }
+      ]
+    },
+    {
+      "id": "word-35",
+      "topicId": "verb-noun-collocations",
+      "title": "verzichten",
+      "subtitle": "verzichten auf + Akk.",
+      "questions": [
         {
           "id": "vn-35-r1",
           "stage": "recall",
@@ -2137,6 +2993,26 @@
           "de": "Der Verzicht auf das Auto kann zum Umweltschutz beitragen."
         },
         {
+          "id": "vn-35-extra-1",
+          "stage": "transfer",
+          "zh": "为了保护环境，我们可以减少使用汽车，尽可能不开车。",
+          "de": "Um die Umwelt zu schützen, können wir möglichst oft auf das Auto verzichten."
+        },
+        {
+          "id": "vn-35-extra-2",
+          "stage": "transfer",
+          "zh": "许多人无法离开智能手机。",
+          "de": "Viele Menschen können nicht auf ihr Smartphone verzichten."
+        }
+      ]
+    },
+    {
+      "id": "word-36",
+      "topicId": "verb-noun-collocations",
+      "title": "(sich) vorbereiten",
+      "subtitle": "sich vorbereiten auf + Akk.",
+      "questions": [
+        {
           "id": "vn-36-r1",
           "stage": "recall",
           "zh": "为……做准备（动词结构＋介词＋格）",
@@ -2166,6 +3042,26 @@
           "zh": "为考试做准备需要很多时间。",
           "de": "Die Vorbereitung auf die Prüfung braucht viel Zeit."
         },
+        {
+          "id": "vn-36-extra-1",
+          "stage": "transfer",
+          "zh": "实习可以帮助学生为职业生活做好准备。",
+          "de": "Ein Praktikum kann Studierende auf das Berufsleben vorbereiten."
+        },
+        {
+          "id": "vn-36-extra-2",
+          "stage": "transfer",
+          "zh": "我正在准备一个口头报告。",
+          "de": "Ich bereite eine Präsentation vor."
+        }
+      ]
+    },
+    {
+      "id": "word-37",
+      "topicId": "verb-noun-collocations",
+      "title": "wissen",
+      "subtitle": "wissen über + Akk. / von + Dat.",
+      "questions": [
         {
           "id": "vn-37-r1",
           "stage": "recall",
@@ -2197,6 +3093,26 @@
           "de": "Lesen kann unser Wissen über andere Kulturen erweitern."
         },
         {
+          "id": "vn-37-extra-1",
+          "stage": "transfer",
+          "zh": "我想更多地了解德国文化。",
+          "de": "Ich möchte mehr über die deutsche Kultur wissen."
+        },
+        {
+          "id": "vn-37-extra-2",
+          "stage": "transfer",
+          "zh": "理论知识应该在实践中得到运用。",
+          "de": "Theoretisches Wissen sollte in der Praxis angewendet werden."
+        }
+      ]
+    },
+    {
+      "id": "word-38",
+      "topicId": "verb-noun-collocations",
+      "title": "zweifeln",
+      "subtitle": "zweifeln an + Dat.",
+      "questions": [
+        {
           "id": "vn-38-r1",
           "stage": "recall",
           "zh": "怀疑……（动词结构＋介词＋格）",
@@ -2215,6 +3131,12 @@
           "de": "Ich zweifle an seiner Geschichte."
         },
         {
+          "id": "vn-38-extra-1",
+          "stage": "rebuild",
+          "zh": "我对他讲述的故事持有疑虑。（名词表达）",
+          "de": "Ich habe Zweifel an seiner Geschichte."
+        },
+        {
           "id": "vn-38-t1",
           "stage": "transfer",
           "zh": "许多人怀疑这种方法的有效性。",
@@ -2225,6 +3147,18 @@
           "stage": "transfer",
           "zh": "我对这个计划有疑虑。",
           "de": "Ich habe Zweifel an diesem Plan."
+        },
+        {
+          "id": "vn-38-extra-2",
+          "stage": "transfer",
+          "zh": "我怀疑这种方法是否有效。",
+          "de": "Ich zweifle daran, dass diese Methode funktioniert."
+        },
+        {
+          "id": "vn-38-extra-3",
+          "stage": "transfer",
+          "zh": "许多人对这项措施的有效性持有疑虑。",
+          "de": "Viele Menschen haben Zweifel an der Wirksamkeit dieser Maßnahme."
         }
       ]
     }
@@ -2250,9 +3184,9 @@
     },
     {
       "id": "verb-noun-collocations",
-      "title": "专题 · 动词与名词固定搭配（38组）",
+      "title": "专题 · 动词与名词搭配（40个词条）",
       "subtitle": "Verben und Nomen mit Präpositionen · A2–B1 / TELC",
-      "description": "中文回忆、原句重组、全新生活与考试场景迁移；包含动介、名介与常用名词结构。"
+      "description": "按笔记顺序逐词练习；原句回译、日常表达、TELC 口语与写作迁移。"
     }
   ]
 }
