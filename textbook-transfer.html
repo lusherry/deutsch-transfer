@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fcfcf8"><title>教材结构迁移 · Deutsch</title><style>
+:root{font-family:system-ui,-apple-system,"PingFang SC","Noto Sans SC",sans-serif;color:#252b2b;background:#fcfcf8;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0}.wrap{max-width:880px;margin:0 auto;padding:28px 20px 80px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:26px}
+.brand{font-size:14px;font-weight:750;letter-spacing:.055em}.eyebrow{font-size:12px;color:#79837d}
+h1{font-size:clamp(26px,5vw,38px);letter-spacing:-.04em;margin:6px 0 10px;font-weight:720}
+p{line-height:1.7;color:#67716d;margin:0}.sub{font-size:14px;margin-bottom:24px}
+button{font:inherit;cursor:pointer;border-radius:12px;border:1px solid #dfe5df;background:#fff;color:#30413b;padding:11px 15px}
+button:hover{border-color:#8eafa0}button:focus-visible,textarea:focus-visible{outline:3px solid #aed8c1;outline-offset:2px}
+.primary{background:#284a3d;border-color:#284a3d;color:#fff}.primary:hover{background:#376451}
+.ghost{background:transparent;border-color:transparent}.small{font-size:13px;padding:8px 10px}
+.mode{display:flex;gap:5px;background:#eff3ed;border-radius:13px;padding:5px;width:max-content;max-width:100%;flex-wrap:wrap}
+.mode button{border:0;background:transparent;padding:9px 13px;font-size:13px}.mode button.active{background:white;box-shadow:0 1px 5px #203c2b19}
+.summary{display:flex;align-items:center;gap:12px;margin:15px 0 24px;color:#68776e;font-size:13px}
+.summary strong{color:#2e4b3d;font-size:20px}.summary span{background:#e4eee5;border-radius:16px;padding:4px 10px}
+.catalog{display:grid;gap:13px}.topic{background:#fff;border:1px solid #e0e8e0;border-radius:19px;overflow:hidden}.topicHead{display:flex;width:100%;align-items:center;gap:14px;text-align:left;padding:21px 19px;border:0;border-radius:0;background:#f4f8f2}.topicHead:hover{background:#ebf3eb}.topicTitle{font-size:18px;font-weight:730}.topicSubtitle{font-size:13px;color:#688275;margin-top:5px}.topicInfo{color:#788b7d;font-size:12px;white-space:nowrap}.topicBody{display:grid;gap:9px;padding:12px}.topicBody .module{box-shadow:none;background:#fff}.topicBody .module:hover{background:#f8fbf7}.topicOverview{background:#ecf3ed!important;border-color:#d5e4d7!important}.topicClosed{display:none}.module{display:flex;text-align:left;gap:14px;align-items:center;background:white;border:1px solid #e3e9e3;border-radius:17px;padding:19px;width:100%;transition:transform .12s,background .12s}
+.module:hover{background:#f8fbf7;transform:translateY(-1px)}.number{flex:none;width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#e3efde;color:#365d49;font-weight:700}
+.module:nth-child(4n+2) .number{background:#fff1d9;color:#9b652b}.module:nth-child(4n+3) .number{background:#e0eef8;color:#416f92}.module:nth-child(4n+4) .number{background:#f7e7e9;color:#995869}
+.moduleText{flex:1;min-width:0}.moduleName{font-size:16px;font-weight:680}.moduleSub{font-size:13px;color:#777e79;margin-top:4px;overflow-wrap:anywhere}
+.count{flex:none;color:#87928a;font-size:13px}.arrow{font-size:18px;color:#87928a}
+.practice{max-width:710px;margin:0 auto}.topline{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px}.back{font-size:13px}
+.progress{height:6px;background:#ebf0e9;border-radius:8px;overflow:hidden;margin:18px 0 27px}.progressFill{height:100%;background:#6b9e82;transition:width .2s}
+.stage{color:#7b8c80;font-size:13px;margin-bottom:7px}.question{background:#f1f5ef;border-radius:18px;padding:26px 24px;margin-bottom:20px;min-height:156px}
+.questionLabel{font-size:12px;color:#698071;margin-bottom:13px}.questionText{font-size:clamp(19px,4vw,25px);font-weight:630;line-height:1.6;white-space:pre-wrap}
+textarea{resize:vertical;min-height:128px;width:100%;border:1px solid #d9e4d9;border-radius:14px;background:white;padding:17px;font:inherit;font-size:17px;line-height:1.65;color:#273a30}
+.answer{padding:18px 20px;border-radius:14px;border:1px solid #d7e7dc;background:#f9fbf8;margin:16px 0;line-height:1.8;overflow-wrap:anywhere}
+.answer b{color:#32634c}.hint{color:#8b8c86;font-size:12px;line-height:1.6;margin-top:8px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.actions button{flex:1;min-width:120px}.finish{text-align:center;padding:46px 25px;background:#f2f6ef;border-radius:20px}
+footer{margin-top:42px;padding-top:20px;border-top:1px solid #e9eee9;font-size:12px;color:#9aa59c}
+.loading{padding:25px;color:#768378}.hidden{display:none!important}
+@media(max-width:520px){.wrap{padding:20px 14px 70px}.module{padding:15px 12px;gap:10px}.count{font-size:12px}.question{padding:20px 17px}.actions button{min-width:100px}.summary{gap:8px;flex-wrap:wrap}}
+.navLinks{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0 24px}.navLinks a{color:#365d49;font-size:14px;text-decoration:none;border-bottom:1px solid #a9bbae;padding:4px 0}.chapter{display:flex;justify-content:space-between;align-items:center;text-align:left;gap:12px;padding:17px 20px;font-weight:650}.chapter small{font-weight:400;color:#6d8575;white-space:nowrap}.chapter:disabled{opacity:.45;cursor:default}.control{display:flex;align-items:center;gap:12px;margin:20px 0;flex-wrap:wrap}.control label{font-size:14px;display:flex;align-items:center;gap:8px}.selected{background:#d9ecdd;border-color:#648e73}.answer #reference{white-space:pre-wrap;font-size:18px;margin:9px 0}.answer .hint{white-space:pre-wrap}.question{min-height:145px}.navLinks a.current{font-weight:700}.questionText{font-weight:600}.muted{color:#66796f;font-size:13px}</style></head><body data-type="transfer"><main class="wrap">
+<header><div class="brand">教材结构迁移 <span style="color:#87a795">/ Deutsch</span></div><button id="home" class="ghost small hidden">← 返回目录</button></header>
+<nav class="navLinks"><a href="./index.html">旧版词汇练习</a><a href="./textbook-original.html" >原句检测</a><a href="./textbook-transfer.html" class="current" aria-current="page">结构迁移</a></nav>
+<section id="catalog"><h1>教材结构迁移</h1><p class="sub">看中文，在新的语境中独立表达；核对后查看核心结构。</p><div id="overview" class="summary">正在加载题库……</div><div class="control"><label><input type="checkbox" id="random"> 随机顺序</label><button id="resume" class="primary small hidden">继续上次练习</button></div><div id="chapters" class="catalog"></div></section>
+<section id="practice" class="practice hidden"><div class="topline"><span class="eyebrow" id="chapter"></span><span class="eyebrow" id="counter"></span></div><div class="progress"><div id="progress" class="progressFill"></div></div>
+<div id="active"><div class="question"><div class="questionLabel">中文 → 德语</div><div class="questionText" id="prompt"></div></div><textarea id="input" aria-label="德语答案" lang="de" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="写下完整德语句子"></textarea>
+<div class="answer hidden" id="reveal"><b id="status"></b><div id="reference"></div><div class="hint" id="structure"></div><div class="hint">请根据核心结构自行判断；不同表达不自动判错。</div><div class="actions"><button id="markGood">已掌握</button><button id="markReview">待复习</button></div></div>
+<div class="actions"><button id="check">检查答案</button><button id="next" class="primary">下一题 →</button></div><div class="actions"><button id="prev" class="ghost">← 上一题</button></div></div>
+<div class="finish hidden" id="finished"><h1 style="font-size:28px">完成本轮练习</h1><p id="finishSummary"></p><div class="actions"><button class="primary" id="retry">重练未掌握题目</button><button id="finishHome">返回目录</button></div></div>
+</section><footer>Kapitel 11–17 · 两套题库及练习记录互相独立 · 进度仅保存在当前浏览器</footer></main><script>
+(()=>{"use strict";
+const $=id=>document.getElementById(id), isOriginal=document.body.dataset.type==="original";
+const storage="deutsch-textbook-"+(isOriginal?"original":"transfer")+"-v1";
+let data=[], session=null, results={};
+const norm=s=>String(s||"").normalize("NFC").trim().replace(/\s+/g," ");
+function alternatives(q){
+ const answer=q.de; if(!isOriginal||!answer.includes(" / "))return [answer];
+ const [left,right]=answer.split(" / ");const marker=left.lastIndexOf(" von ")>=0?" von ":" an ";const at=left.lastIndexOf(marker);
+ if(at<0)return [answer];return [answer,left+".",left.slice(0,at)+" "+right];
+}
+function exact(q,s){return alternatives(q).some(a=>norm(a)===norm(s));}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function save(){try{localStorage.setItem(storage,JSON.stringify({session,results}));}catch{}}
+function load(){try{const v=JSON.parse(localStorage.getItem(storage)||"null");session=v?.session||null;results=v?.results||{};}catch{}}
+function current(){return data.find(q=>q.id===session?.ids[session.pos]);}
+function home(){ $("catalog").classList.remove("hidden");$("practice").classList.add("hidden");$("home").classList.add("hidden");catalog();}
+function catalog(){
+ const container=$("chapters");container.replaceChildren();
+ const groups=[["all","全部章节",data],...[11,12,13,14,15,16,17].map(c=>[String(c),"Kapitel "+c,data.filter(q=>q.chapter===c)]),["review","错题 / 待复习",data.filter(q=>results[q.id]==="review")]];
+ for(const [key,title,items] of groups){
+  const b=document.createElement("button");b.className="chapter";b.disabled=!items.length;
+  const label=document.createElement("span");label.textContent=title;const count=document.createElement("small");
+  const good=items.filter(q=>results[q.id]==="correct").length;
+  count.textContent=items.length+" 题 · 已掌握 "+good;b.append(label,count);
+  b.onclick=()=>start(key,items);container.append(b);
+ }
+ $("resume").classList.toggle("hidden",!session||session.done||!session.ids?.length);
+ $("overview").textContent=data.length+" 题 · 已掌握 "+data.filter(q=>results[q.id]==="correct").length+" · 待复习 "+data.filter(q=>results[q.id]==="review").length;
+}
+function start(key,items){
+ const ids=items.map(q=>q.id);if($("random").checked)shuffle(ids);
+ session={key,ids,pos:0,answers:{},checked:{},verdicts:{},done:false};open();
+}
+function open(){
+ if(!session?.ids?.length||!session.ids.every(id=>data.some(q=>q.id===id))){session=null;home();return;}
+ $("catalog").classList.add("hidden");$("practice").classList.remove("hidden");$("home").classList.remove("hidden");draw();window.scrollTo(0,0);
+}
+function draw(){
+ $("finished").classList.toggle("hidden",!session.done);$("active").classList.toggle("hidden",session.done);
+ if(session.done){
+ const vals=Object.values(session.verdicts);
+ $("finishSummary").textContent="共 "+session.ids.length+" 题 · 已掌握 "+vals.filter(v=>v==="correct").length+" · 待复习 "+vals.filter(v=>v==="review").length+" · 未判定 "+(session.ids.length-vals.length);
+ save();return;}
+ const q=current(), id=q.id, answer=session.answers[id]||"", checked=!!session.checked[id], verdict=session.verdicts[id];
+ $("chapter").textContent="Kapitel "+q.chapter;
+ $("counter").textContent=(session.pos+1)+" / "+session.ids.length;
+ $("progress").style.width=(session.pos+1)/session.ids.length*100+"%";
+ $("prompt").textContent=q.zh;
+ $("input").value=answer;
+ $("reveal").classList.toggle("hidden",!checked);
+ $("reference").textContent=checked?q.de:"";
+ $("structure").textContent=checked&&!isOriginal?"核心结构："+q.structure:"";
+ $("status").textContent=checked?(exact(q,answer)?"与参考答案一致":isOriginal?(answer.trim()?"与原句不完全一致":"未作答"):"参考答案（其他地道表达也可能成立）"):"";
+ $("markGood").classList.toggle("selected",verdict==="correct");$("markReview").classList.toggle("selected",verdict==="review");
+ $("check").textContent=checked?"隐藏答案":"检查答案";
+ $("prev").disabled=session.pos===0;$("next").textContent=session.pos===session.ids.length-1?"完成本轮":"下一题 →";save();
+}
+function mark(v){const q=current();session.verdicts[q.id]=v;results[q.id]=v;draw();}
+$("input").addEventListener("input",e=>{const q=current();session.answers[q.id]=e.target.value;if(session.checked[q.id]||session.verdicts[q.id]){delete session.checked[q.id];delete session.verdicts[q.id];delete results[q.id];$("reveal").classList.add("hidden");$("check").textContent="检查答案";}save();});
+$("check").onclick=()=>{const q=current();if(session.checked[q.id]){session.checked[q.id]=false;draw();return;}session.checked[q.id]=true;if(isOriginal||exact(q,session.answers[q.id]))mark(exact(q,session.answers[q.id])?"correct":"review");else draw();};
+$("markGood").onclick=()=>mark("correct");$("markReview").onclick=()=>mark("review");
+$("next").onclick=()=>{const q=current();if(!session.verdicts[q.id]){session.verdicts[q.id]="review";results[q.id]="review";}if(session.pos+1===session.ids.length)session.done=true;else session.pos++;draw();window.scrollTo(0,0);};
+$("prev").onclick=()=>{if(session.pos>0){session.pos--;draw();}};
+$("home").onclick=home;$("finishHome").onclick=home;$("resume").onclick=open;
+$("retry").onclick=()=>{const items=session.ids.filter(id=>session.verdicts[id]!=="correct").map(id=>data.find(q=>q.id===id));if(items.length)start("review",items);else home();};
+fetch("./data/textbook-"+(isOriginal?"original":"transfer")+".json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("加载失败");return r.json();}).then(d=>{data=d;load();catalog();}).catch(e=>{$("overview").textContent="题库加载失败，请刷新页面。";});
+})();</script></body></html>

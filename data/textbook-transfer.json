@@ -1,0 +1,922 @@
+[
+  {
+    "id": "11-01-a",
+    "source": "11-01",
+    "chapter": 11,
+    "structure": "liegen auf/in + Dat.（地理位置）",
+    "zh": "这座小城市位于一个岛上。",
+    "de": "Die kleine Stadt liegt auf einer Insel."
+  },
+  {
+    "id": "11-01-b",
+    "source": "11-01",
+    "chapter": 11,
+    "structure": "liegen in/an + Dat.；地理描述",
+    "zh": "这座城市位于一条宽阔的河流旁。",
+    "de": "Die Stadt liegt an einem breiten Fluss."
+  },
+  {
+    "id": "11-02-a",
+    "source": "11-02",
+    "chapter": 11,
+    "structure": "etwas in + Akk. unterteilen",
+    "zh": "可以把这次展览分为三个部分。",
+    "de": "Man kann die Ausstellung in drei Teile unterteilen."
+  },
+  {
+    "id": "11-03-a",
+    "source": "11-03",
+    "chapter": 11,
+    "structure": "nicht zu … und nicht zu …",
+    "zh": "这间公寓既不太大，也不太小。",
+    "de": "Die Wohnung ist nicht zu groß und nicht zu klein."
+  },
+  {
+    "id": "11-04-a",
+    "source": "11-04",
+    "chapter": 11,
+    "structure": "Es ist mein Traum, … zu …",
+    "zh": "在德国学习艺术史是我的梦想。",
+    "de": "Es ist mein Traum, in Deutschland Kunstgeschichte zu studieren."
+  },
+  {
+    "id": "11-05-a",
+    "source": "11-05",
+    "chapter": 11,
+    "structure": "jemandem verbieten, … zu …",
+    "zh": "老师禁止我们在课堂上使用手机。",
+    "de": "Der Lehrer verbietet uns, im Unterricht das Handy zu benutzen."
+  },
+  {
+    "id": "11-06-a",
+    "source": "11-06",
+    "chapter": 11,
+    "structure": "in/bei etwas mitspielen（可分动词）",
+    "zh": "许多年轻演员参演了这部电视剧。",
+    "de": "In der Serie spielen viele junge Schauspieler mit."
+  },
+  {
+    "id": "11-07-a",
+    "source": "11-07",
+    "chapter": 11,
+    "structure": "typisch + 形容词；名词前的副词",
+    "zh": "这是一道典型的中国菜。",
+    "de": "Das ist ein typisch chinesisches Gericht."
+  },
+  {
+    "id": "11-08-a",
+    "source": "11-08",
+    "chapter": 11,
+    "structure": "同位语 + dass 从句",
+    "zh": "安娜，我的一位同事，说这家博物馆非常有趣。",
+    "de": "Anna, eine Kollegin von mir, sagt, dass dieses Museum sehr interessant ist."
+  },
+  {
+    "id": "11-08-b",
+    "source": "11-08",
+    "chapter": 11,
+    "structure": "同位语 + dass 从句",
+    "zh": "布雷德坎普，一位德国艺术史学家，认为图像能够产生影响。",
+    "de": "Bredekamp, ein deutscher Kunsthistoriker, meint, dass Bilder eine Wirkung haben können."
+  },
+  {
+    "id": "11-09-a",
+    "source": "11-09",
+    "chapter": 11,
+    "structure": "zu + Dat. passen",
+    "zh": "这件家具与我们的公寓很相配。",
+    "de": "Das Möbelstück passt zu unserer Wohnung."
+  },
+  {
+    "id": "11-10-a",
+    "source": "11-10",
+    "chapter": 11,
+    "structure": "Bilder von … im Kopf haben；bei + 名词化动词",
+    "zh": "想到童年时，我的脑海中浮现出和朋友一起玩耍的画面。",
+    "de": "Wenn ich an meine Kindheit denke, habe ich Bilder von meinen Freunden beim gemeinsamen Spielen im Kopf."
+  },
+  {
+    "id": "11-11-a",
+    "source": "11-11",
+    "chapter": 11,
+    "structure": "Als + 身份；Satzklammer/V2",
+    "zh": "作为大学生，人们也会认识来自其他国家的人。",
+    "de": "Als Student lernt man auch Menschen aus anderen Ländern kennen."
+  },
+  {
+    "id": "11-12-a",
+    "source": "11-12",
+    "chapter": 11,
+    "structure": "es geht um die Frage, wie …；zufrieden mit",
+    "zh": "这次调查讨论的问题是，人们对工作有多满意。",
+    "de": "In dieser Umfrage geht es um die Frage, wie zufrieden die Menschen mit ihrer Arbeit sind."
+  },
+  {
+    "id": "11-12-b",
+    "source": "11-12",
+    "chapter": 11,
+    "structure": "es geht um die Frage, ob …",
+    "zh": "这篇文章讨论的问题是，大学教育是否应该免费。",
+    "de": "In diesem Artikel geht es um die Frage, ob das Studium kostenlos sein sollte."
+  },
+  {
+    "id": "11-13-a",
+    "source": "11-13",
+    "chapter": 11,
+    "structure": "auf der anderen Seite；dazu führen, dass …；zu schätzen wissen",
+    "zh": "另一方面，社交媒体也导致人们不再懂得珍惜面对面的交流。",
+    "de": "Soziale Medien führen aber auf der anderen Seite auch dazu, dass die Menschen persönliche Gespräche nicht mehr zu schätzen wissen."
+  },
+  {
+    "id": "11-13-b",
+    "source": "11-13",
+    "chapter": 11,
+    "structure": "dazu führen, dass …",
+    "zh": "过高的房租导致越来越多的学生住在城市郊区。",
+    "de": "Zu hohe Mieten führen dazu, dass immer mehr Studierende am Stadtrand wohnen."
+  },
+  {
+    "id": "11-14-a",
+    "source": "11-14",
+    "chapter": 11,
+    "structure": "sich über + Akk. beschweren；wenn 与无 wenn 条件句",
+    "zh": "他抱怨一切：天气冷时，他觉得太冷；太阳一出来，他又觉得太热。",
+    "de": "Er beschwert sich über alles: Wenn es kalt ist, ist es ihm zu kalt. Scheint die Sonne, ist es ihm zu heiß."
+  },
+  {
+    "id": "11-14-b",
+    "source": "11-14",
+    "chapter": 11,
+    "structure": "wenn 省略后的条件句（动词首位）",
+    "zh": "下雨的话，我们就待在家里。天气好的话，我们就去徒步。",
+    "de": "Regnet es, bleiben wir zu Hause. Ist das Wetter schön, gehen wir wandern."
+  },
+  {
+    "id": "11-15-a",
+    "source": "11-15",
+    "chapter": 11,
+    "structure": "sich über + Akk. freuen；nicht mehr",
+    "zh": "她已经无法再为学习中的小进步感到高兴了。",
+    "de": "Sie kann sich nicht mehr über die kleinen Fortschritte beim Lernen freuen."
+  },
+  {
+    "id": "11-16-a",
+    "source": "11-16",
+    "chapter": 11,
+    "structure": "entscheiden + 间接疑问句（welch-/wohin/was）",
+    "zh": "我可以自己决定在哪所大学学习、搬去哪里以及读哪些书。",
+    "de": "Ich kann entscheiden, an welcher Universität ich studiere, wohin ich ziehe und welche Bücher ich lese."
+  },
+  {
+    "id": "11-16-b",
+    "source": "11-16",
+    "chapter": 11,
+    "structure": "间接疑问句：welch- / wann",
+    "zh": "我还不知道应该申请哪所大学，也不知道什么时候搬家。",
+    "de": "Ich weiß noch nicht, an welcher Universität ich mich bewerben soll und wann ich umziehe."
+  },
+  {
+    "id": "12-01-a",
+    "source": "12-01",
+    "chapter": 12,
+    "structure": "bei + Dat.；große Augen machen；属格",
+    "zh": "在看到这份账单时，那家餐厅的顾客惊讶地睁大了眼睛。",
+    "de": "Bei dieser Rechnung hat der Gast eines Restaurants große Augen gemacht."
+  },
+  {
+    "id": "12-01-b",
+    "source": "12-01",
+    "chapter": 12,
+    "structure": "etwas an jemanden weiterleiten",
+    "zh": "您可以把这封邮件转发给您的同事吗？",
+    "de": "Können Sie diese E-Mail an Ihre Kollegin weiterleiten?"
+  },
+  {
+    "id": "12-02-a",
+    "source": "12-02",
+    "chapter": 12,
+    "structure": "nach einiger Zeit；jemanden bitten, … zu dürfen",
+    "zh": "过了一段时间，她请求老师允许自己提前回家。",
+    "de": "Nach einiger Zeit hat sie den Lehrer gebeten, früher nach Hause gehen zu dürfen."
+  },
+  {
+    "id": "12-02-b",
+    "source": "12-02",
+    "chapter": 12,
+    "structure": "jemanden bitten, etwas zu tun",
+    "zh": "我请求同事帮我准备展览。",
+    "de": "Ich habe meinen Kollegen gebeten, mir bei der Vorbereitung der Ausstellung zu helfen."
+  },
+  {
+    "id": "12-03-a",
+    "source": "12-03",
+    "chapter": 12,
+    "structure": "dabei；etwas in + Akk. schreiben",
+    "zh": "在这个过程中，她把自己的电话号码写进了申请表。",
+    "de": "Dabei hat sie ihre Telefonnummer in das Anmeldeformular geschrieben."
+  },
+  {
+    "id": "12-04-a",
+    "source": "12-04",
+    "chapter": 12,
+    "structure": "um was für ein … handelt es sich?",
+    "zh": "这究竟是一种什么样的合同？",
+    "de": "Um was für einen Vertrag handelt es sich denn?"
+  },
+  {
+    "id": "12-04-b",
+    "source": "12-04",
+    "chapter": 12,
+    "structure": "es handelt sich um + Akk.（陈述）",
+    "zh": "这是一套带小阳台的单间公寓。",
+    "de": "Es handelt sich um ein Einzimmerapartment mit einem kleinen Balkon."
+  },
+  {
+    "id": "12-05-a",
+    "source": "12-05",
+    "chapter": 12,
+    "structure": "sich tun（设备无反应）",
+    "zh": "我按了按钮，但还是一点反应也没有。",
+    "de": "Ich habe auf den Knopf gedrückt, aber da tut sich einfach nichts."
+  },
+  {
+    "id": "12-05-b",
+    "source": "12-05",
+    "chapter": 12,
+    "structure": "sich tun（情况没有变化）",
+    "zh": "我已经等了两周，但什么进展都没有。",
+    "de": "Ich warte schon seit zwei Wochen, aber es tut sich einfach nichts."
+  },
+  {
+    "id": "12-06-a",
+    "source": "12-06",
+    "chapter": 12,
+    "structure": "sich etwas herunterladen；Partizip II 作状语；mit ins/in … legen",
+    "zh": "请您下载申请表，填好后将它一起放进信封里。",
+    "de": "Laden Sie sich bitte das Anmeldeformular herunter und legen Sie es ausgefüllt mit in den Umschlag."
+  },
+  {
+    "id": "12-07-a",
+    "source": "12-07",
+    "chapter": 12,
+    "structure": "in der Regel；innerhalb + Gen.；zurückkriegen",
+    "zh": "通常您会在一个月内收到退回的钱。",
+    "de": "Sie kriegen Ihr Geld in der Regel innerhalb eines Monats zurück."
+  },
+  {
+    "id": "12-08-a",
+    "source": "12-08",
+    "chapter": 12,
+    "structure": "Umstände bedauern（客服道歉）",
+    "zh": "对于这些不便，我们深表歉意。",
+    "de": "Wir bedauern die Umstände."
+  },
+  {
+    "id": "12-09-a",
+    "source": "12-09",
+    "chapter": 12,
+    "structure": "um welchen … geht es denn?",
+    "zh": "请问具体是哪一份订单呢？",
+    "de": "Um welche Bestellung geht es denn?"
+  },
+  {
+    "id": "12-10-a",
+    "source": "12-10",
+    "chapter": 12,
+    "structure": "bei jemandem sein（送达时间）",
+    "zh": "那么包裹明天就会到您那里。",
+    "de": "Das Paket ist dann morgen bei Ihnen."
+  },
+  {
+    "id": "12-11-a",
+    "source": "12-11",
+    "chapter": 12,
+    "structure": "Wie sieht es mit + Dat. aus?",
+    "zh": "那么，下周的看房预约情况怎么样呢？",
+    "de": "Wie sieht’s denn mit dem Besichtigungstermin nächste Woche aus?"
+  },
+  {
+    "id": "12-12-a",
+    "source": "12-12",
+    "chapter": 12,
+    "structure": "anfangen, etwas zu tun",
+    "zh": "孩子们开始唱歌。",
+    "de": "Die Kinder fangen an zu singen."
+  },
+  {
+    "id": "12-13-a",
+    "source": "12-13",
+    "chapter": 12,
+    "structure": "etwas für jemanden bei jemandem abholen；Perfekt",
+    "zh": "我妹妹刚才在您这里帮我取了一份包裹。",
+    "de": "Meine Schwester hat vorhin ein Paket für mich bei Ihnen abgeholt."
+  },
+  {
+    "id": "12-14-a",
+    "source": "12-14",
+    "chapter": 12,
+    "structure": "direkt von + Dat. zu + Dat. kommen",
+    "zh": "她直接从大学到我们这里来了！",
+    "de": "Sie ist direkt von der Universität zu uns gekommen!"
+  },
+  {
+    "id": "12-15-a",
+    "source": "12-15",
+    "chapter": 12,
+    "structure": "müssen + Infinitiv Perfekt（过去推测）",
+    "zh": "这个设备之前肯定就已经坏了！",
+    "de": "Das Gerät muss vorher schon kaputt gewesen sein!"
+  },
+  {
+    "id": "12-15-b",
+    "source": "12-15",
+    "chapter": 12,
+    "structure": "müssen + Infinitiv Perfekt（行为推测）",
+    "zh": "他肯定已经忘了这个预约。",
+    "de": "Er muss den Termin schon vergessen haben."
+  },
+  {
+    "id": "12-16-a",
+    "source": "12-16",
+    "chapter": 12,
+    "structure": "bei jemandem eingehen；Zeitangabe … später",
+    "zh": "申请材料两天后到了我这里。",
+    "de": "Die Bewerbungsunterlagen sind zwei Tage später bei mir eingegangen."
+  },
+  {
+    "id": "12-17-a",
+    "source": "12-17",
+    "chapter": 12,
+    "structure": "allerdings；unzufrieden sein；并列主语",
+    "zh": "然而，我和我的同事都非常不满意。",
+    "de": "Allerdings sind meine Kollegin und ich sehr unzufrieden."
+  },
+  {
+    "id": "12-18-a",
+    "source": "12-18",
+    "chapter": 12,
+    "structure": "nur wegen + Gen.；原因置首",
+    "zh": "我们仅仅是因为漂亮的阳台才租了这套公寓的！",
+    "de": "Nur wegen des schönen Balkons haben wir die Wohnung gemietet!"
+  },
+  {
+    "id": "12-18-b",
+    "source": "12-18",
+    "chapter": 12,
+    "structure": "wegen + Gen.（阴性）",
+    "zh": "仅仅因为高昂的房租，她才搬走了。",
+    "de": "Nur wegen der hohen Miete ist sie ausgezogen."
+  },
+  {
+    "id": "12-19-a",
+    "source": "12-19",
+    "chapter": 12,
+    "structure": "nicht …, sondern …（纠正数量）",
+    "zh": "我收到的不是五本书，而是三本书。",
+    "de": "Ich habe nicht fünf, sondern drei Bücher bekommen."
+  },
+  {
+    "id": "12-20-a",
+    "source": "12-20",
+    "chapter": 12,
+    "structure": "zudem；Komparativ + als",
+    "zh": "此外，这间房比网上照片里的要小。",
+    "de": "Zudem ist das Zimmer kleiner als auf dem Foto im Internet."
+  },
+  {
+    "id": "12-21-a",
+    "source": "12-21",
+    "chapter": 12,
+    "structure": "darüber hinaus；jemandem fehlt etwas",
+    "zh": "除此之外，其中一辆自行车还缺少一个车轮。",
+    "de": "Darüber hinaus fehlt einem Fahrrad ein Rad."
+  },
+  {
+    "id": "12-21-b",
+    "source": "12-21",
+    "chapter": 12,
+    "structure": "jemandem fehlt etwas（人作第三格）",
+    "zh": "除此之外，我们还缺少一张桌子。",
+    "de": "Darüber hinaus fehlt uns ein Tisch."
+  },
+  {
+    "id": "13-01-a",
+    "source": "13-01",
+    "chapter": 13,
+    "structure": "sich (Dat.) etwas teilen；am Ende + Gen.",
+    "zh": "我们所有人还共用走廊尽头的洗衣机。",
+    "de": "Wir teilen uns auch alle die Waschmaschine am Ende des Flurs."
+  },
+  {
+    "id": "13-02-a",
+    "source": "13-02",
+    "chapter": 13,
+    "structure": "宾语提前；sich etwas teilen；zu zweit/dritt/viert",
+    "zh": "不过，这间办公室只有我们两个人共用。",
+    "de": "Das Büro teilen wir uns aber nur zu zweit."
+  },
+  {
+    "id": "13-03-a",
+    "source": "13-03",
+    "chapter": 13,
+    "structure": "das klappt eigentlich ganz gut",
+    "zh": "我们轮流做饭。实际上，这样安排还挺顺利的。",
+    "de": "Wir kochen abwechselnd. Das klappt eigentlich ganz gut."
+  },
+  {
+    "id": "13-04-a",
+    "source": "13-04",
+    "chapter": 13,
+    "structure": "obwohl + Nebensatz；Hauptsatz V2",
+    "zh": "虽然我们有不同的工作时间，但我们基本上总能一起吃晚饭。",
+    "de": "Obwohl wir unterschiedliche Arbeitszeiten haben, essen wir eigentlich immer zusammen zu Abend."
+  },
+  {
+    "id": "13-05-a",
+    "source": "13-05",
+    "chapter": 13,
+    "structure": "einer/eine von …；mit denen（关系从句）",
+    "zh": "她是我经常一起去博物馆的那些朋友中的一个。",
+    "de": "Das ist eine von den Freundinnen, mit denen ich oft ins Museum gehe."
+  },
+  {
+    "id": "13-05-b",
+    "source": "13-05",
+    "chapter": 13,
+    "structure": "eine von …；Relativsatz + an denen",
+    "zh": "这是我曾经参加过的那些展览中的一个。",
+    "de": "Das ist eine von den Ausstellungen, an denen ich teilgenommen habe."
+  },
+  {
+    "id": "13-06-a",
+    "source": "13-06",
+    "chapter": 13,
+    "structure": "Grüße aus + Dat.；warten auf + Akk.",
+    "zh": "来自寒冷的柏林的问候。我们还在等待春天的到来。",
+    "de": "Viele Grüße aus dem kalten Berlin. Wir warten noch auf den Frühlingsanfang."
+  },
+  {
+    "id": "13-07-a",
+    "source": "13-07",
+    "chapter": 13,
+    "structure": "nun；schon fast vorbei sein",
+    "zh": "如今，我的德语课程已经快结束了。",
+    "de": "Nun ist mein Deutschkurs schon fast vorbei."
+  },
+  {
+    "id": "13-08-a",
+    "source": "13-08",
+    "chapter": 13,
+    "structure": "zuerst einmal；sich bei + Dat. für + Akk. bedanken",
+    "zh": "首先，我想衷心地感谢您对我的帮助。",
+    "de": "Zuerst einmal möchte ich mich ganz herzlich bei Ihnen für Ihre Hilfe bedanken."
+  },
+  {
+    "id": "13-08-b",
+    "source": "13-08",
+    "chapter": 13,
+    "structure": "sich bei jemandem für etwas bedanken",
+    "zh": "我想感谢我的老师给予我的支持。",
+    "de": "Ich möchte mich bei meinem Lehrer für seine Unterstützung bedanken."
+  },
+  {
+    "id": "13-09-a",
+    "source": "13-09",
+    "chapter": 13,
+    "structure": "jemanden auf + Akk. vorbereiten",
+    "zh": "这门语言课让我为在德国的学习做好了充分的准备。",
+    "de": "Der Sprachkurs hat mich sehr gut auf das Studium in Deutschland vorbereitet."
+  },
+  {
+    "id": "13-09-b",
+    "source": "13-09",
+    "chapter": 13,
+    "structure": "sich auf + Akk. vorbereiten",
+    "zh": "我正在为语言考试做准备。",
+    "de": "Ich bereite mich auf die Sprachprüfung vor."
+  },
+  {
+    "id": "13-10-a",
+    "source": "13-10",
+    "chapter": 13,
+    "structure": "über das Internet kennenlernen；auf der Suche nach + Dat.；Relativsatz",
+    "zh": "我还在中国的时候，就在网上认识了两名也在找语言伙伴的德国学生。",
+    "de": "Ich habe noch in China über das Internet zwei deutsche Studenten kennengelernt, die auch auf der Suche nach einem Sprachpartner waren."
+  },
+  {
+    "id": "13-10-b",
+    "source": "13-10",
+    "chapter": 13,
+    "structure": "auf der Suche nach + Dat.",
+    "zh": "我正在寻找一套离大学不太远的公寓。",
+    "de": "Ich bin auf der Suche nach einer Wohnung, die nicht zu weit von der Universität entfernt ist."
+  },
+  {
+    "id": "13-11-a",
+    "source": "13-11",
+    "chapter": 13,
+    "structure": "als + Perfekt；gleich + Perfekt",
+    "zh": "当我九月抵达柏林时，我马上找到了一份工作。",
+    "de": "Als ich im September in Berlin angekommen bin, habe ich gleich einen Job gefunden."
+  },
+  {
+    "id": "13-12-a",
+    "source": "13-12",
+    "chapter": 13,
+    "structure": "sich gut verstehen",
+    "zh": "我和我的室友相处得相当不错。",
+    "de": "Meine Mitbewohnerin und ich verstehen uns ganz gut."
+  },
+  {
+    "id": "14-01-a",
+    "source": "14-01",
+    "chapter": 14,
+    "structure": "von wem?；träumen von + Dat.；人称代词",
+    "zh": "你梦见谁了？——我梦见了我的老师（女）／她。",
+    "de": "Von wem träumst du? – Ich träume von meiner Lehrerin / von ihr."
+  },
+  {
+    "id": "14-01-b",
+    "source": "14-01",
+    "chapter": 14,
+    "structure": "wovon?；davon + zu-Infinitiv",
+    "zh": "你梦想做什么？——我梦想环游世界。",
+    "de": "Wovon träumst du? – Ich träume davon, eine Weltreise zu machen."
+  },
+  {
+    "id": "14-02-a",
+    "source": "14-02",
+    "chapter": 14,
+    "structure": "an wen?；denken an + Akk.；人称代词",
+    "zh": "你在想谁？——我在想我的朋友（男）／他。",
+    "de": "An wen denkst du? – Ich denke an meinen Freund / an ihn."
+  },
+  {
+    "id": "14-02-b",
+    "source": "14-02",
+    "chapter": 14,
+    "structure": "woran?；an + Akk.",
+    "zh": "你在想什么？——我在想我的考试。",
+    "de": "Woran denkst du? – Ich denke an meine Prüfung."
+  },
+  {
+    "id": "14-03-a",
+    "source": "14-03",
+    "chapter": 14,
+    "structure": "bekannt sein für + Akk.",
+    "zh": "这家博物馆因其现代艺术收藏而出名。",
+    "de": "Dieses Museum ist bekannt für seine Sammlung moderner Kunst."
+  },
+  {
+    "id": "14-04-a",
+    "source": "14-04",
+    "chapter": 14,
+    "structure": "einverstanden sein mit + Dat.",
+    "zh": "你同意这个建议吗？",
+    "de": "Bist du einverstanden mit dem Vorschlag?"
+  },
+  {
+    "id": "14-05-a",
+    "source": "14-05",
+    "chapter": 14,
+    "structure": "oft；am Anfang；noch；laufen（进展）",
+    "zh": "通常在学习的刚开始，一切都还很顺利。",
+    "de": "Oft läuft am Anfang des Studiums noch alles super."
+  },
+  {
+    "id": "14-06-a",
+    "source": "14-06",
+    "chapter": 14,
+    "structure": "doch；schon nach kurzer Zeit",
+    "zh": "然而，最初的困难往往在很短的时间之后就出现了。",
+    "de": "Doch oft beginnen die ersten Schwierigkeiten schon nach kurzer Zeit."
+  },
+  {
+    "id": "14-07-a",
+    "source": "14-07",
+    "chapter": 14,
+    "structure": "wenn；mit Sicherheit；zu + Dat. führen",
+    "zh": "如果室友不互相交谈，那肯定会引发误会。",
+    "de": "Wenn die Mitbewohner nicht miteinander sprechen, führt das mit Sicherheit zu Missverständnissen."
+  },
+  {
+    "id": "14-07-b",
+    "source": "14-07",
+    "chapter": 14,
+    "structure": "zu + Dat. führen（名词宾语）",
+    "zh": "频繁的争吵可能会导致严重的问题。",
+    "de": "Häufige Streitereien können zu ernsthaften Problemen führen."
+  },
+  {
+    "id": "14-08-a",
+    "source": "14-08",
+    "chapter": 14,
+    "structure": "unter dem Motto；in + Akk./aus + Dat.；was … fehlt",
+    "zh": "在这一理念下，人们可以在这里把自己不再使用的书放进一个公共书柜，并从书柜中取出自己还缺少的东西。",
+    "de": "Unter dem Motto kann man hier seine nicht mehr genutzten Bücher in einen öffentlichen Bücherschrank stellen und aus dem Bücherschrank herausnehmen, was einem selbst noch fehlt."
+  },
+  {
+    "id": "14-08-b",
+    "source": "14-08",
+    "chapter": 14,
+    "structure": "jemandem fehlt etwas；was 作关系代词",
+    "zh": "你可以买下你在家里还缺少的东西。",
+    "de": "Du kannst kaufen, was dir zu Hause noch fehlt."
+  },
+  {
+    "id": "14-09-a",
+    "source": "14-09",
+    "chapter": 14,
+    "structure": "so；etwas vor + Dat. retten",
+    "zh": "这样我们就能避免旧书被扔进垃圾桶。",
+    "de": "So retten wir alte Bücher vor der Tonne!"
+  },
+  {
+    "id": "14-10-a",
+    "source": "14-10",
+    "chapter": 14,
+    "structure": "sich beschäftigen mit + Dat.",
+    "zh": "我的本科论文探讨的是图像理论。",
+    "de": "Meine Bachelorarbeit beschäftigt sich mit der Bildtheorie."
+  },
+  {
+    "id": "15-01-a",
+    "source": "15-01",
+    "chapter": 15,
+    "structure": "über + Akk. bestimmen；A und nicht B",
+    "zh": "在这个项目中，由学生而不是老师决定主题。",
+    "de": "Bei diesem Projekt bestimmen die Studierenden und nicht die Lehrkräfte über das Thema."
+  },
+  {
+    "id": "15-02-a",
+    "source": "15-02",
+    "chapter": 15,
+    "structure": "auf + Akk. aufpassen；jemandem helfen",
+    "zh": "祖父母照看孩子们并帮助他们。",
+    "de": "Die Großeltern passen auf die Kinder auf und helfen ihnen."
+  },
+  {
+    "id": "15-02-b",
+    "source": "15-02",
+    "chapter": 15,
+    "structure": "auf sie aufpassen / ihnen helfen",
+    "zh": "孩子们在幼儿园里。幼教人员照看他们并帮助他们。",
+    "de": "Die Kinder sind im Kindergarten. Die Erzieher passen auf sie auf und helfen ihnen."
+  },
+  {
+    "id": "15-03-a",
+    "source": "15-03",
+    "chapter": 15,
+    "structure": "mit + Dat.；also 同位解释；entweder … oder …；sich an einer Universität bewerben",
+    "zh": "凭借学士学位，也就是第一个大学学位，人们既可以开始工作，也可以向大学申请硕士学位项目。",
+    "de": "Mit einem Bachelor, also einem ersten Hochschulabschluss, kann man entweder anfangen zu arbeiten oder sich an einer Universität für ein Masterstudium bewerben."
+  },
+  {
+    "id": "15-03-b",
+    "source": "15-03",
+    "chapter": 15,
+    "structure": "entweder … oder …；反身动词",
+    "zh": "毕业后，我要么找一份工作，要么申请一个硕士项目。",
+    "de": "Nach dem Studium suche ich entweder einen Job oder bewerbe mich für ein Masterstudium."
+  },
+  {
+    "id": "15-04-a",
+    "source": "15-04",
+    "chapter": 15,
+    "structure": "wenn；es nicht leicht haben；denn；并列动宾",
+    "zh": "当学生开始大学学习时，他们的处境并不容易，因为这时他们必须承担责任：寻找住房、组织学习、支付账单。",
+    "de": "Wenn Studierende ihr Studium beginnen, haben sie es nicht leicht, denn dann müssen sie Verantwortung übernehmen: eine Wohnung suchen, das Studium organisieren, Rechnungen bezahlen."
+  },
+  {
+    "id": "15-05-a",
+    "source": "15-05",
+    "chapter": 15,
+    "structure": "immer weniger/immer mehr；stattdessen",
+    "zh": "遗憾的是，越来越少的人读纸质书，取而代之的是越来越多的人使用电子书。",
+    "de": "Leider lesen aber immer weniger Menschen gedruckte Bücher, stattdessen nutzen immer mehr Menschen E-Books."
+  },
+  {
+    "id": "15-05-b",
+    "source": "15-05",
+    "chapter": 15,
+    "structure": "immer mehr/immer weniger；stattdessen",
+    "zh": "越来越少的学生去图书馆，取而代之的是越来越多的学生在家学习。",
+    "de": "Immer weniger Studierende gehen in die Bibliothek, stattdessen lernen immer mehr Studierende zu Hause."
+  },
+  {
+    "id": "15-06-a",
+    "source": "15-06",
+    "chapter": 15,
+    "structure": "aus diesem Grund；einführen",
+    "zh": "出于这个原因，大学也想引入一项新的规定。",
+    "de": "Aus diesem Grund will die Universität auch eine neue Regelung einführen."
+  },
+  {
+    "id": "15-07-a",
+    "source": "15-07",
+    "chapter": 15,
+    "structure": "sich für + Akk. engagieren",
+    "zh": "这些艺术家致力于儿童的文化教育。",
+    "de": "Diese Künstler engagieren sich für die kulturelle Bildung von Kindern."
+  },
+  {
+    "id": "16-01-a",
+    "source": "16-01",
+    "chapter": 16,
+    "structure": "von + Dat. aus；konnte；最高级",
+    "zh": "从我的房间可以看到这座城市最美丽的广场。",
+    "de": "Von meinem Zimmer aus konnte ich die schönsten Plätze der Stadt sehen."
+  },
+  {
+    "id": "16-02-a",
+    "source": "16-02",
+    "chapter": 16,
+    "structure": "Perfekt + obwohl + Plusquamperfekt；方向副词",
+    "zh": "尽管父母之前禁止我们这样做，我们还是有时骑自行车到那里去了。",
+    "de": "Wir sind manchmal mit dem Fahrrad dorthin gefahren, obwohl unsere Eltern das verboten hatten."
+  },
+  {
+    "id": "16-02-b",
+    "source": "16-02",
+    "chapter": 16,
+    "structure": "obwohl + Plusquamperfekt（先过去）",
+    "zh": "尽管我之前已经预订了房间，我还是不得不寻找另一套住宿。",
+    "de": "Ich musste eine andere Unterkunft suchen, obwohl ich vorher ein Zimmer reserviert hatte."
+  },
+  {
+    "id": "16-03-a",
+    "source": "16-03",
+    "chapter": 16,
+    "structure": "es gab；alles, was …；列举",
+    "zh": "在这家商店里有我需要的一切：纸、笔和书。",
+    "de": "In diesem Geschäft gab es alles, was ich brauchte: Papier, Stifte und Bücher."
+  },
+  {
+    "id": "16-04-a",
+    "source": "16-04",
+    "chapter": 16,
+    "structure": "um + Akk. herum；es gibt",
+    "zh": "我们大学周围有咖啡馆、书店和公园。",
+    "de": "Um unsere Universität herum gibt es Cafés, Buchhandlungen und Parks."
+  },
+  {
+    "id": "16-05-a",
+    "source": "16-05",
+    "chapter": 16,
+    "structure": "etwas in guter Erinnerung haben；宾语提前",
+    "zh": "我对自己在柏林度过的第一个学期有着美好的回忆。",
+    "de": "Mein erstes Semester in Berlin habe ich in guter Erinnerung."
+  },
+  {
+    "id": "16-06-a",
+    "source": "16-06",
+    "chapter": 16,
+    "structure": "mit + Dat. zusammenhängen",
+    "zh": "很多健康问题与压力有关。",
+    "de": "Viele gesundheitliche Probleme hängen mit Stress zusammen."
+  },
+  {
+    "id": "16-06-b",
+    "source": "16-06",
+    "chapter": 16,
+    "structure": "mit + Dat. zusammenhängen（问题与原因）",
+    "zh": "大学生的住房问题往往与高房租有关。",
+    "de": "Die Probleme der Studierenden bei der Wohnungssuche hängen oft mit hohen Mieten zusammen."
+  },
+  {
+    "id": "16-07-a",
+    "source": "16-07",
+    "chapter": 16,
+    "structure": "durfte + Infinitiv；während",
+    "zh": "我可以在花园里玩耍，而父亲则在做饭。",
+    "de": "Ich durfte im Garten spielen, während mein Vater gekocht hat."
+  },
+  {
+    "id": "16-08-a",
+    "source": "16-08",
+    "chapter": 16,
+    "structure": "Was können … tun, um … zu …?",
+    "zh": "学校可以做些什么来减少食物浪费呢？",
+    "de": "Was können Schulen tun, um Lebensmittelverschwendung zu reduzieren?"
+  },
+  {
+    "id": "16-08-b",
+    "source": "16-08",
+    "chapter": 16,
+    "structure": "um … zu …（目的）",
+    "zh": "我们可以做些什么来提高自己的德语水平？",
+    "de": "Was können wir tun, um unsere Deutschkenntnisse zu verbessern?"
+  },
+  {
+    "id": "16-09-a",
+    "source": "16-09",
+    "chapter": 16,
+    "structure": "nicht …, bevor …",
+    "zh": "在工作完成之前，我不会回家。",
+    "de": "Ich gehe nicht nach Hause, bevor die Arbeit fertig ist."
+  },
+  {
+    "id": "16-09-b",
+    "source": "16-09",
+    "chapter": 16,
+    "structure": "bevor；动词句末",
+    "zh": "在提交申请之前，我必须准备所有材料。",
+    "de": "Ich muss alle Unterlagen vorbereiten, bevor ich die Bewerbung abschicke."
+  },
+  {
+    "id": "16-10-a",
+    "source": "16-10",
+    "chapter": 16,
+    "structure": "表语形容词；wenn",
+    "zh": "如果您学习一门新语言，定期复习是很重要的。",
+    "de": "Regelmäßige Wiederholungen sind wichtig, wenn Sie eine neue Sprache lernen."
+  },
+  {
+    "id": "16-11-a",
+    "source": "16-11",
+    "chapter": 16,
+    "structure": "fast … Jahre alt sein；als + 过去事件",
+    "zh": "我开始上小学时快七岁了。",
+    "de": "Ich war fast sieben Jahre alt, als ich in die Grundschule gekommen bin."
+  },
+  {
+    "id": "16-12-a",
+    "source": "16-12",
+    "chapter": 16,
+    "structure": "Angst vor + Dat.；seitdem + Perfekt",
+    "zh": "自从我在电梯里被困过之后，我就一直害怕电梯。",
+    "de": "Ich habe Angst vor Aufzügen, seitdem ich einmal in einem Aufzug stecken geblieben bin."
+  },
+  {
+    "id": "16-12-b",
+    "source": "16-12",
+    "chapter": 16,
+    "structure": "seitdem（状态持续）",
+    "zh": "自从开始学习德语以来，我每天都读德语文章。",
+    "de": "Seitdem ich angefangen habe, Deutsch zu lernen, lese ich jeden Tag deutsche Texte."
+  },
+  {
+    "id": "16-13-a",
+    "source": "16-13",
+    "chapter": 16,
+    "structure": "sich an + Akk. erinnern；Modalverb + nicht",
+    "zh": "我记不起我的第一天上学了。",
+    "de": "Ich kann mich an meinen ersten Schultag nicht erinnern."
+  },
+  {
+    "id": "16-13-b",
+    "source": "16-13",
+    "chapter": 16,
+    "structure": "sich an + Akk. erinnern；过去情景",
+    "zh": "我清楚地记得那次展览。",
+    "de": "Ich erinnere mich ganz genau an diese Ausstellung."
+  },
+  {
+    "id": "17-01-a",
+    "source": "17-01",
+    "chapter": 17,
+    "structure": "es gibt + Akk.；keinen/einen；doch",
+    "zh": "这里有锤子吗？我一把也找不到。——有啊，箱子里有一把。",
+    "de": "Gibt es hier einen Hammer? Ich finde keinen. – Doch, in der Kiste gibt es einen."
+  },
+  {
+    "id": "17-01-b",
+    "source": "17-01",
+    "chapter": 17,
+    "structure": "阴性代词：keine/eine",
+    "zh": "这里有剪刀吗？我一把也找不到。——有啊，工具包里有一把。",
+    "de": "Gibt es hier eine Schere? Ich finde keine. – Doch, in der Werkzeugtasche gibt es eine."
+  },
+  {
+    "id": "17-02-a",
+    "source": "17-02",
+    "chapter": 17,
+    "structure": "物主代词第四格与第一格；名词省略",
+    "zh": "我们用你的电脑还是我的电脑？——就用你的吧，我的坏了。",
+    "de": "Nehmen wir deinen oder meinen Computer? – Gern deinen, meiner ist kaputt."
+  },
+  {
+    "id": "17-02-b",
+    "source": "17-02",
+    "chapter": 17,
+    "structure": "中性物主代词：deins/meins",
+    "zh": "我们用你的手机还是我的手机？——就用你的吧，我的没电了。",
+    "de": "Nehmen wir dein oder mein Handy? – Gern deins, meins ist nicht aufgeladen."
+  },
+  {
+    "id": "17-03-a",
+    "source": "17-03",
+    "chapter": 17,
+    "structure": "keiner（Nom. m.）；welche（Nom. Pl.）",
+    "zh": "这里有杯子吗？桌子上一个也没有。——有啊，柜子里有几个。",
+    "de": "Ist hier ein Becher? Auf dem Tisch steht keiner. – Ja, im Schrank sind welche."
+  },
+  {
+    "id": "17-03-b",
+    "source": "17-03",
+    "chapter": 17,
+    "structure": "中性否定代词 + 复数 welche",
+    "zh": "这里有玻璃杯吗？桌子上一个也没有。——有啊，厨房里有几个。",
+    "de": "Ist hier ein Glas? Auf dem Tisch steht keins. – Ja, in der Küche sind welche."
+  }
+]
